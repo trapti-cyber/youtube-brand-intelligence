@@ -1,4 +1,9 @@
 # YouTube Brand Intelligence & Consumer Sentiment Analytics Platform
+## Live Demo
+
+**Try the dashboard here:** [YouTube Brand Intelligence Dashboard](https://youtube-brand-intelligence-dkczqy7phz6pnflmohrvdw.streamlit.app/)
+
+**GitHub Repository:** [View Source Code](https://github.com/trapti-cyber/youtube-brand-intelligence)
 
 ## Project Overview
 
