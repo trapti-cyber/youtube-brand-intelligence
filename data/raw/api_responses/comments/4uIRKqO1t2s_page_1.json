@@ -1,0 +1,554 @@
+{
+    "kind": "youtube#commentThreadListResponse",
+    "etag": "_9zg5ZuumlyJxto2odUytugbJlw",
+    "pageInfo": {
+        "totalResults": 16,
+        "resultsPerPage": 100
+    },
+    "items": [
+        {
+            "kind": "youtube#commentThread",
+            "etag": "k_ySZftF_KEIEZIZ31gQ_Sa_y94",
+            "id": "Ugz3b2g2gHtN3jVNO-Z4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "fL0ZXQxBIqFpSD7Rp4pAzL6wvyI",
+                    "id": "Ugz3b2g2gHtN3jVNO-Z4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Please review decathlon kiprun kipride max running shoes",
+                        "textOriginal": "Please review decathlon kiprun kipride max running shoes",
+                        "authorDisplayName": "@rittikboal9963",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lXNBnVor2T5FVc9Go-w378cXn6JmX-YLkW1G6mVZyFzwgLjg01XTaBOrjvCuKmfuRq9g=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@rittikboal9963",
+                        "authorChannelId": {
+                            "value": "UCwp79FYMQsxoQ6ejCF8hOEQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-03T08:55:24Z",
+                        "updatedAt": "2026-12-03T08:55:24Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Qi1PUTfH6Dd4TlErrtYkOjAQjLY",
+            "id": "Ugyrn2vaXUour9h47pp4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "e5edElbtAIS05CjGg1Qs27q7weA",
+                    "id": "Ugyrn2vaXUour9h47pp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "next review of asian hypertension 17\n1600 Miter and daily Road runners",
+                        "textOriginal": "next review of asian hypertension 17\n1600 Miter and daily Road runners",
+                        "authorDisplayName": "@crabgiluk",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/9wntBRe_MY130bzaL32pIwG4R_3_KsVhzdZWBl34tPbDrv4q2bKRIyyjz-MGanfTxsjJpL8W=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@crabgiluk",
+                        "authorChannelId": {
+                            "value": "UCPY9HZNx9KqTmQDmzi3L2sw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-03T06:28:52Z",
+                        "updatedAt": "2026-12-03T06:28:52Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "cu2oSJXeGcckcVKPCYZH8ex-EP4",
+            "id": "Ugx3fP69in46CE5KSlx4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "KEoHJpGbng1CuALblgQN9PZVxNA",
+                    "id": "Ugx3fP69in46CE5KSlx4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Waiting eagerly for your Adidas Evo SL 2 review.",
+                        "textOriginal": "Waiting eagerly for your Adidas Evo SL 2 review.",
+                        "authorDisplayName": "@hiranmoysarkar4370",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mrD8VaoHxMbkItMME-phIwF36bn5MPcJvWIl487ZmQiOpV=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@hiranmoysarkar4370",
+                        "authorChannelId": {
+                            "value": "UCR_fqPkzcNquxhrODZrKbMQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-12-03T03:11:00Z",
+                        "updatedAt": "2026-12-03T03:11:00Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "pJgkD67MSsQr6dnKrMM0NwzOQcc",
+            "id": "Ugwi-r0DTy8PnWQkG9J4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "HOBVmz1yEcfAkDdssKv80Pj8li4",
+                    "id": "Ugwi-r0DTy8PnWQkG9J4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Hypercushion 17 video",
+                        "textOriginal": "Hypercushion 17 video",
+                        "authorDisplayName": "@mohitpathak633",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ln0xVjZw89cC9o8K5HED9uVfSQzTn8TOzQ4vvRMxZSR-5x=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@mohitpathak633",
+                        "authorChannelId": {
+                            "value": "UCVwCI-hcGBqCpDCSlKQBk4A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-03T01:58:43Z",
+                        "updatedAt": "2026-12-03T01:58:43Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Z0c74I5KYFyyrcbdn9ZDDLoOh_A",
+            "id": "UgwcFivONdZh6SR_rkd4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "izYf6NAKvIaYtI5YPiQxPpfSC9o",
+                    "id": "UgwcFivONdZh6SR_rkd4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Asian hypercushion 15",
+                        "textOriginal": "Asian hypercushion 15",
+                        "authorDisplayName": "@PaNkaJ_vloger6475",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_muPycxyZbPikcfmtb1oU0aP4p1uX3BeDEMtruvPYo=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@PaNkaJ_vloger6475",
+                        "authorChannelId": {
+                            "value": "UCm_Q7W-Z5djRU80DGFLBavQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-03T01:44:23Z",
+                        "updatedAt": "2026-12-03T01:44:23Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "e2pbbEXXCPb6WL1kcXOCE02PLK4",
+            "id": "UgxUVGqn-xY19wsSQGB4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "tsqEi63f5uPYADhQDn0gz0RvrBA",
+                    "id": "UgxUVGqn-xY19wsSQGB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Addidas adizero Evo sl 2",
+                        "textOriginal": "Addidas adizero Evo sl 2",
+                        "authorDisplayName": "@sandippramanik8713",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mZxIlCfAxNQCRaNULIduP1zxXUedl_6niHvSprDApSVw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@sandippramanik8713",
+                        "authorChannelId": {
+                            "value": "UCeqIN52z5Cf1i-Ft7L3C7dg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-12-02T18:20:20Z",
+                        "updatedAt": "2026-12-02T18:20:20Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "mZxPSauizW1ZaKA6YE0CEueLR5s",
+            "id": "Ugzq7E7pJ81Mu1Y-d9B4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "nODSMrVe5l6HD3ifhuobins2uZ0",
+                    "id": "Ugzq7E7pJ81Mu1Y-d9B4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Next hypercushion 15 and 17 review 🙏",
+                        "textOriginal": "Next hypercushion 15 and 17 review 🙏",
+                        "authorDisplayName": "@Thebathroomsinger-o5l",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mZqeYLRHlkF5J0el6aD8k7Ss7PIN7YaPqYVewVZ73Bslg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Thebathroomsinger-o5l",
+                        "authorChannelId": {
+                            "value": "UC3Km6AW6yLYLtb8Q4UutwHw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-02T18:08:14Z",
+                        "updatedAt": "2026-12-02T18:08:14Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "00fYEBZl-79kAH1mK-2qkJtufXg",
+            "id": "UgyXBSGqqzHo2ydlAFd4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "jEU5gnYxqIm0TxXns1GYMFilUQ4",
+                    "id": "UgyXBSGqqzHo2ydlAFd4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Next review of adidas zenboost + running shoes",
+                        "textOriginal": "Next review of adidas zenboost + running shoes",
+                        "authorDisplayName": "@MdWasim-lc8rb",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_llIUvJ4xI8akdadQwo904MdSrNYmFGd9JIHmp1mnc=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@MdWasim-lc8rb",
+                        "authorChannelId": {
+                            "value": "UCGckP9qJOs7gwUgD7u82FlQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-02T17:20:06Z",
+                        "updatedAt": "2026-12-02T17:20:06Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "lazQEGLB57p6cC1uvsBC226Ji88",
+            "id": "UgxYwJto1gL5F2BPiDl4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "W_EtBg4ftu7nNB7wTVW6lG7ruRE",
+                    "id": "UgxYwJto1gL5F2BPiDl4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Please make a review video of decathlon joger flow 190.1",
+                        "textOriginal": "Please make a review video of decathlon joger flow 190.1",
+                        "authorDisplayName": "@SSS-cr7cd",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/8KxESdNrIET7K0U43qpSoWeBL0gcKFSccJDspPF6ZFq508sN-N9l2scIYqRg1K2OTq1lV3Iv=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@SSS-cr7cd",
+                        "authorChannelId": {
+                            "value": "UCyEvcws-k40j0LMXjFsgdjw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-02T15:48:54Z",
+                        "updatedAt": "2026-12-02T15:49:09Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "IIyiUHVqHfVqw6Ou4NflVKfvjVU",
+            "id": "UgxVe9qpmOHKNYprSI14AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "yq0AT9Bksn7bfYjbpiX15Fbtg74",
+                    "id": "UgxVe9qpmOHKNYprSI14AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Asian hypercution 15 ka review do sir and mam",
+                        "textOriginal": "Asian hypercution 15 ka review do sir and mam",
+                        "authorDisplayName": "@moryagrafix",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mHmuU06D7d5sBRgDRpRTvVd8vsSTtRz8SeQaLfhG4HVx1vDFIuKij6U4A3NXKz4jBOYA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@moryagrafix",
+                        "authorChannelId": {
+                            "value": "UCMivvo5gZwmsRKicQhSSizA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-02T15:46:31Z",
+                        "updatedAt": "2026-12-02T15:46:31Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "a3IFCRNVhp7mn88qxiO0tO3GwkU",
+            "id": "Ugxas2geuJ8JgT3akuh4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "vEq26DHfUIZMPL36aDmvgAI1yfs",
+                    "id": "Ugxas2geuJ8JgT3akuh4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Ma'am what is the minimum amount i should spend on a shoes for daily training and full marathons so i don't face any injury in long run\nAnd also suggest a shoe in that price",
+                        "textOriginal": "Ma'am what is the minimum amount i should spend on a shoes for daily training and full marathons so i don't face any injury in long run\nAnd also suggest a shoe in that price",
+                        "authorDisplayName": "@ANANDKUMAR-ot3es",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nHNmhgK4mtwlkvbYzWQNsHe7dvV4nJKisK6SmVW8O7u9Pa8T0cWxyinae9f8_eisKzEw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ANANDKUMAR-ot3es",
+                        "authorChannelId": {
+                            "value": "UCj5nsdhLqCQkkgfq9dTczFA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-12-02T12:54:13Z",
+                        "updatedAt": "2026-12-02T12:54:13Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ftR-bu1C6t9w2KGR_4PWirRx64I",
+            "id": "Ugz6tUpE3HYKxvIzRmx4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Cn6Svd9sCL0BPab55sH9suzngHU",
+                    "id": "Ugz6tUpE3HYKxvIzRmx4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Dont you think asian should focus on value for money shoes rather than launching new hypercusion every month? Like new models are above 2k on the other hand red tape flow plus is giving excellent value at just 1200.",
+                        "textOriginal": "Dont you think asian should focus on value for money shoes rather than launching new hypercusion every month? Like new models are above 2k on the other hand red tape flow plus is giving excellent value at just 1200.",
+                        "authorDisplayName": "@julingajjar",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nNq7B_1qVnuoG0FSHB-28krZOvB_9a0pnP68U0km4=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@julingajjar",
+                        "authorChannelId": {
+                            "value": "UCViOCWyUMauJVMk80Woo4Pg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-12-02T12:39:54Z",
+                        "updatedAt": "2026-12-02T12:39:54Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Zhjjusr_F7stHu5T3BQgAP7QbAk",
+            "id": "UgwtU4ZcNNclMjyyXw94AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "puppdoy_md_A6YTq0Xi2R6PjJ7o",
+                    "id": "UgwtU4ZcNNclMjyyXw94AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "please make a detailed video on Asian hypercusion 17",
+                        "textOriginal": "please make a detailed video on Asian hypercusion 17",
+                        "authorDisplayName": "@balajeekumar6382",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k72kUK-NdEdKfvEjJEUjhKu5jOpxP8mcXuVAfdnchHTvhLLwVeyihENTDtYpKNM5EVmA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@balajeekumar6382",
+                        "authorChannelId": {
+                            "value": "UC3Xc40luhNjSlUG-eXQLkrw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-12-02T12:33:22Z",
+                        "updatedAt": "2026-12-02T12:33:22Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "xE3wc6_PJ5M-rXWADQBr6yIv2-4",
+            "id": "Ugwcsc_PUomwyQ2Vo8l4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "XTDsTrq1Zi7_d-zp9u1y5J0-KJY",
+                    "id": "Ugwcsc_PUomwyQ2Vo8l4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Please make a detailed review of the Asian Hypercusion 17 running shoes. I'm especially interested in their performance for 1600m, 3200m and 5000m running, including cushioning, comfort, responsiveness, grip and durability. It would be really helpful for runners considering this shoe.",
+                        "textOriginal": "Please make a detailed review of the Asian Hypercusion 17 running shoes. I'm especially interested in their performance for 1600m, 3200m and 5000m running, including cushioning, comfort, responsiveness, grip and durability. It would be really helpful for runners considering this shoe.",
+                        "authorDisplayName": "@KamdevDoley",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/XcSZN1-UeDTuX_J0LJQdCp_ynWTcZVu37x5IiFPjLU0TaXweQ0BFyMOYXNnzkQQwxgQHWhAEjQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@KamdevDoley",
+                        "authorChannelId": {
+                            "value": "UCAXi1sc4ocKy1lcS6VyfM4A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-12-02T11:59:10Z",
+                        "updatedAt": "2026-12-02T11:59:10Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "_C0lKxTk4uxl63rFAbe23R_8rKw",
+            "id": "UgwzdHEkuMIMBcxULSt4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "S3OP5H28Ls5aQDyMQXVjx0MXWd8",
+                    "id": "UgwzdHEkuMIMBcxULSt4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "Please make a review on the adventra trail running shoes",
+                        "textOriginal": "Please make a review on the adventra trail running shoes",
+                        "authorDisplayName": "@prashantchavan-hd3lw",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/hvOwRk7StQYlODmAD5YGspOwCwqi2XED0SIn1T97oa_KdpHgpI6S_urqhArBSeRlu2FNhCZ8RA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@prashantchavan-hd3lw",
+                        "authorChannelId": {
+                            "value": "UC2_YvEOPqEP4zBNPtDo3eDw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-12-02T11:50:06Z",
+                        "updatedAt": "2026-12-02T11:50:06Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "iCiHBo8kACwR-hqM1lReWtfp3g0",
+            "id": "UgyyhfmQgLu4mZfN4W54AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "4uIRKqO1t2s",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "HNI-FDgcedTaOcD0lpkaOZwoxuc",
+                    "id": "UgyyhfmQgLu4mZfN4W54AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "4uIRKqO1t2s",
+                        "textDisplay": "I have a full marathon in few days,pls recommend a budget running shoe around 3 to 4k",
+                        "textOriginal": "I have a full marathon in few days,pls recommend a budget running shoe around 3 to 4k",
+                        "authorDisplayName": "@ANANDKUMAR-mv2du",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/f3udESjCnM0TkbgQa6vDt0qj6Qi0un3pqLMIyJP43cTpI0z4yJrNNSHBid24ayW75JfO050YVw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ANANDKUMAR-mv2du",
+                        "authorChannelId": {
+                            "value": "UCDfZdCN1_eBSwagZCzZzoNQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-12-02T11:45:52Z",
+                        "updatedAt": "2026-12-02T11:45:52Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        }
+    ]
+}

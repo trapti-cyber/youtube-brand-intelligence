@@ -1,0 +1,452 @@
+{
+    "kind": "youtube#searchListResponse",
+    "etag": "6BAPWlHCvmJ5ZOSgwWvIngEriv4",
+    "nextPageToken": "CAoQAA",
+    "regionCode": "IN",
+    "pageInfo": {
+        "totalResults": 1000000,
+        "resultsPerPage": 10
+    },
+    "items": [
+        {
+            "kind": "youtube#searchResult",
+            "etag": "4_wj1wHQPLRmTfQYMs3kE6G16HY",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "cbGU8MVXS-I"
+            },
+            "snippet": {
+                "publishedAt": "2026-10-26T02:02:20Z",
+                "channelId": "UC49YWqNkg_MKqSUGr_jUU6A",
+                "title": "ASICS Running Shoes Line up 2026 Decoded",
+                "description": "Not every running shoe is built for the same job. ASICS has a shoe for almost every type of run, but knowing where each one ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/cbGU8MVXS-I/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/cbGU8MVXS-I/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/cbGU8MVXS-I/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/cbGU8MVXS-I/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/cbGU8MVXS-I/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Athletico",
+                "liveBroadcastContent": "none",
+                "publishTime": "2026-10-26T02:02:20Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "mtLDY-01EPFZD5wz3RAtHb6EUf0",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "S1zS6jwBK64"
+            },
+            "snippet": {
+                "publishedAt": "2025-04-18T17:00:38Z",
+                "channelId": "UCgU3BF4Dmt5AA_zbOMDh5OQ",
+                "title": "Don’t Buy the Wrong ASICS! Full Review: Novablast 5, Gel-Cumulus 27, Gel-Nimbus 27",
+                "description": "Which ASICS shoe is right for you? I compare the Novablast 5, Gel-Cumulus 27, and Gel-Nimbus 27 so you don't waste money on ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/S1zS6jwBK64/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/S1zS6jwBK64/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/S1zS6jwBK64/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/S1zS6jwBK64/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/S1zS6jwBK64/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Runner Karoline Olsen",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-04-18T17:00:38Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "rbwvFn3zzgMYOwwwXhzEIeJT8G0",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "3pZnYgQ9V4E"
+            },
+            "snippet": {
+                "publishedAt": "2025-09-12T09:44:38Z",
+                "channelId": "UChEGMKC5tj30djxbAsUgvAA",
+                "title": "New Asics Superblast 2 😍 #asics #running #asicsrunning #goruntheone #trackandfield #athletics",
+                "description": "Click the related video link on the screen to watch the full review and get the Amazon link! Get the Asics Superblast 2 here: ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/3pZnYgQ9V4E/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/3pZnYgQ9V4E/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/3pZnYgQ9V4E/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/3pZnYgQ9V4E/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/3pZnYgQ9V4E/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Go Run",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-09-12T09:44:38Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "zfDJd9d4wqolwVIwTmiSYsO8qj4",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "C5A8d3q-P44"
+            },
+            "snippet": {
+                "publishedAt": "2026-09-15T12:19:53Z",
+                "channelId": "UCD3cPocdE2nfIwcNbfswfhQ",
+                "title": "“I Didn’t Expect the Novablast 6 to Feel Like THIS! 🤯🔥 #ASICS #ASICSNovablast6 #Novablast6 #shorts",
+                "description": "Taking a detailed look at the ASICS Novablast 6 From the overall design and cushioning setup to the ride feel, stability, and ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/C5A8d3q-P44/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/C5A8d3q-P44/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/C5A8d3q-P44/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/C5A8d3q-P44/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/C5A8d3q-P44/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "StrideStyle",
+                "liveBroadcastContent": "none",
+                "publishTime": "2026-09-15T12:19:53Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "PRidblmj8pfwqP4GoiWXUP8FpTI",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "cgUGjXxELYE"
+            },
+            "snippet": {
+                "publishedAt": "2026-07-02T06:05:51Z",
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "title": "The only running shoes you need? 😳 #asics #novablast #6",
+                "description": "",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/cgUGjXxELYE/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/cgUGjXxELYE/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/cgUGjXxELYE/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/cgUGjXxELYE/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/cgUGjXxELYE/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Jason Jogs",
+                "liveBroadcastContent": "none",
+                "publishTime": "2026-07-02T06:05:51Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "Jk-mzWpRFnEcFHX1p56w8A0hrP4",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "h4LvU8DSQSo"
+            },
+            "snippet": {
+                "publishedAt": "2026-09-08T07:05:13Z",
+                "channelId": "UC8tRLgtV1soMY464cGlp8-Q",
+                "title": "ASICS METASPEED RAY - BEST PROFESSIONAL RUNNING SHOES",
+                "description": "www.shivenderkanwar.com.",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/h4LvU8DSQSo/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/h4LvU8DSQSo/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/h4LvU8DSQSo/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/h4LvU8DSQSo/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/h4LvU8DSQSo/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Shivender Kanwar",
+                "liveBroadcastContent": "none",
+                "publishTime": "2026-09-08T07:05:13Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "I1yHwTEOQC4eJ65ePsvxjczPneY",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "rTP1dZ9SWmM"
+            },
+            "snippet": {
+                "publishedAt": "2025-03-05T15:46:03Z",
+                "channelId": "UCd9z6oGHC9WCjx1wLsLzuPw",
+                "title": "🔥Cutting the ASICS Magic Speed 3 in half! 🔪 Shocking Results! 🤯 #shorts #fyp",
+                "description": "Cutting the ASICS Magic Speed 3 in half! Shocking Results! #shorts #fyp What's REALLY inside the ASICS Magic Speed ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/rTP1dZ9SWmM/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/rTP1dZ9SWmM/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/rTP1dZ9SWmM/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/rTP1dZ9SWmM/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/rTP1dZ9SWmM/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Glidners",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-03-05T15:46:03Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "NNx6nBf2DKri3EBbzpizNT9GkBw",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "cxXKOEDj-Mc"
+            },
+            "snippet": {
+                "publishedAt": "2026-09-27T05:02:07Z",
+                "channelId": "UCpolTY-OgcjPQvgHWRNPUaA",
+                "title": "Asics noosa tri 16 vs asics hyperspeed 6 comparison",
+                "description": "Asics noosa tri 16 Asics hyperspeed 6 Best running shoes for men Best running shoes under 5000 #asics #asicsnoosatri16 ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/cxXKOEDj-Mc/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/cxXKOEDj-Mc/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/cxXKOEDj-Mc/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/cxXKOEDj-Mc/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/cxXKOEDj-Mc/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Sachin Pisar",
+                "liveBroadcastContent": "none",
+                "publishTime": "2026-09-27T05:02:07Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "HFNV5p4jSU3EDOCqh-8iF1MWpxI",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "EKHkdHRSO4g"
+            },
+            "snippet": {
+                "publishedAt": "2025-08-29T03:03:35Z",
+                "channelId": "UCH53WP0MZvJVc6L0zLi8flw",
+                "title": "Why Nimbus &amp; Kayano are ASICS’ Best-Selling Shoes Every Year in Tamil",
+                "description": "ASICS Nimbus Premium neutral daily trainer Focus = maximum comfort, plush cushioning, soft landings Best for runners with a ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/EKHkdHRSO4g/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/EKHkdHRSO4g/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/EKHkdHRSO4g/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/EKHkdHRSO4g/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/EKHkdHRSO4g/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "RunWithBala",
+                "liveBroadcastContent": "none",
+                "publishTime": "2025-08-29T03:03:35Z"
+            }
+        },
+        {
+            "kind": "youtube#searchResult",
+            "etag": "kJHFBrX7mkoV0cs0jsz9jGZEUGw",
+            "id": {
+                "kind": "youtube#video",
+                "videoId": "UAVM7LBR2eQ"
+            },
+            "snippet": {
+                "publishedAt": "2026-10-11T11:00:35Z",
+                "channelId": "UCOEmQg2_hPGHkBThZPf5mqA",
+                "title": "ASICS Running Shoes Lineup 2026: Which One Is for You? (Every Model Explained)",
+                "description": "ASICS Running Shoes Lineup 2026: Which One Is for You? (Every Model Explained) ▷ Links to the ASICS running shoes listed ...",
+                "thumbnails": {
+                    "default": {
+                        "url": "https://i.ytimg.com/vi/UAVM7LBR2eQ/default.jpg",
+                        "width": 120,
+                        "height": 90
+                    },
+                    "medium": {
+                        "url": "https://i.ytimg.com/vi/UAVM7LBR2eQ/mqdefault.jpg",
+                        "width": 320,
+                        "height": 180
+                    },
+                    "high": {
+                        "url": "https://i.ytimg.com/vi/UAVM7LBR2eQ/hqdefault.jpg",
+                        "width": 480,
+                        "height": 360
+                    },
+                    "standard": {
+                        "url": "https://i.ytimg.com/vi/UAVM7LBR2eQ/sddefault.jpg",
+                        "width": 640,
+                        "height": 480
+                    },
+                    "maxres": {
+                        "url": "https://i.ytimg.com/vi/UAVM7LBR2eQ/maxresdefault.jpg",
+                        "width": 1280,
+                        "height": 720
+                    }
+                },
+                "channelTitle": "Extra Mile Reviews",
+                "liveBroadcastContent": "none",
+                "publishTime": "2026-10-11T11:00:35Z"
+            }
+        }
+    ]
+}

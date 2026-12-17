@@ -1,0 +1,418 @@
+{
+    "kind": "youtube#commentThreadListResponse",
+    "etag": "b4ruKwCfEMhLKnn9Mb9jFiOEXG0",
+    "pageInfo": {
+        "totalResults": 12,
+        "resultsPerPage": 100
+    },
+    "items": [
+        {
+            "kind": "youtube#commentThread",
+            "etag": "tN7O1_pn0fwO6dRUKeujbxLNXFc",
+            "id": "UgydxRL-cVTlVls-QVJ4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "nPcnA3bI2v7PTs_8VsKD6qAG58A",
+                    "id": "UgydxRL-cVTlVls-QVJ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "I always wait for the TR and lite-show version, those are the best colorways imo.",
+                        "textOriginal": "I always wait for the TR and lite-show version, those are the best colorways imo.",
+                        "authorDisplayName": "@wowmawc",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mwkrO4W_dCc5vi-ku0VbFO_fVoOa0gkc9QWN__rg8=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@wowmawc",
+                        "authorChannelId": {
+                            "value": "UCchXu_Z9LYSM69SdpG4_VEw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 11,
+                        "publishedAt": "2026-07-05T16:21:58Z",
+                        "updatedAt": "2026-07-05T16:21:58Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "sx1l_Yf-XzeONlAJHeJLqRPNIT8",
+            "id": "Ugy9ngT1F7NwFP5wvdB4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "hvFf_Gaa8saA-E8NwJHYpF6vx3U",
+                    "id": "Ugy9ngT1F7NwFP5wvdB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "Looks like nolvablast 3",
+                        "textOriginal": "Looks like nolvablast 3",
+                        "authorDisplayName": "@khairuddinrahmat678",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l7bNijJAYgDJ2qDpXGLxALfA3m-FQvU01mJmiZuCef_8tu=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@khairuddinrahmat678",
+                        "authorChannelId": {
+                            "value": "UCP3LiA4W_WrS1Pa5rzG1R4g"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-07-05T03:50:08Z",
+                        "updatedAt": "2026-07-05T03:50:08Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Sqf6_uo1owVtTM2rzIOL0sfglSM",
+            "id": "UgyqdQvxDFhmMBuEGN54AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "zLloNZaGunOhwflxn3OBFHyw3SI",
+                    "id": "UgyqdQvxDFhmMBuEGN54AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "That color has Novablast 3 vibes",
+                        "textOriginal": "That color has Novablast 3 vibes",
+                        "authorDisplayName": "@rapapipi6031",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/fpDgvaCYziOkX0C7GpG1jjhmVYTZYP-l6zVaLxBXVoogShX4fE3po1T2-IZYm1I2DmNLpcPY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@rapapipi6031",
+                        "authorChannelId": {
+                            "value": "UCcktF-KEvNnJ-P4cXGQgmDw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-07-05T03:45:50Z",
+                        "updatedAt": "2026-07-05T03:45:50Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "kuf-TcncHVkFusqeoAmzOpV_Z-k",
+            "id": "UgwlIGETGDXoXySm-SB4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "UMmFDKt92EmfI_VlyTvn1QyJN_0",
+                    "id": "UgwlIGETGDXoXySm-SB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "That's a sick ass colour",
+                        "textOriginal": "That's a sick ass colour",
+                        "authorDisplayName": "@SuperBroomBrooom",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lA7jr0LZvBQFLmBc7jijnVjyoazsJEdCveoYk4bFvSLqy3mJRIVzhAwp7IKIkTOUTl9A=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@SuperBroomBrooom",
+                        "authorChannelId": {
+                            "value": "UC5nZjxFUoBzaXuYb6e966rA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 6,
+                        "publishedAt": "2026-07-05T02:37:25Z",
+                        "updatedAt": "2026-07-05T02:37:25Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "WDhAkAjDdiL06WJb2t3EZWlpoy0",
+            "id": "UgxZGEZkXmtjTvzO8NV4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "qZJpI_uBBv9Xo3P8h9NwuuGZLiE",
+                    "id": "UgxZGEZkXmtjTvzO8NV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "Nike vomero plus better.",
+                        "textOriginal": "Nike vomero plus better.",
+                        "authorDisplayName": "@mobsyr",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/667Qytc51KiE1p7f7EavUEIGbhdabfiUzkFi1_HUOPXI7gpuJ_rLWM4eA0--zWNN3EUyaRCMmtw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@mobsyr",
+                        "authorChannelId": {
+                            "value": "UC5q8nz2mOT8EgVUuqRYQmmg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-07-04T12:12:34Z",
+                        "updatedAt": "2026-07-04T12:12:34Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "6Og3N-Tc11WH6CCM-i2CsMxbys4",
+            "id": "Ugy4KN0kn59CVyZrFK54AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "4Bj3gZKQ1Tp76EWM_Y5R5S7NgUg",
+                    "id": "Ugy4KN0kn59CVyZrFK54AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "Vídeo perfeito 🎉",
+                        "textOriginal": "Vídeo perfeito 🎉",
+                        "authorDisplayName": "@Valérias0liveira",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/cw9BK-TxK9NuPZLuWI9EMMQOC4ybK5EUpMjT22o1-cEMUsojRFqzgR8Zn27w8Az-In2_aGNsSw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Val%C3%A9rias0liveira",
+                        "authorChannelId": {
+                            "value": "UC30WSWtUHIZ_TkJeMUZ_IYQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-07-03T23:11:55Z",
+                        "updatedAt": "2026-07-03T23:11:55Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Ar0LfK-S90-SCtTfkrxRMc_hSg4",
+            "id": "Ugy1Nc9ycgrpohndkat4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "VBI3ivC9dPt8SZmD5m8GppMEjNQ",
+                    "id": "Ugy1Nc9ycgrpohndkat4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "Sick bro nice color way Champion socks!!😅",
+                        "textOriginal": "Sick bro nice color way Champion socks!!😅",
+                        "authorDisplayName": "@safarivestment",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/xOzLH-Oju48OD8JAaEWhRdWyGBYont-oWBoF5SgGoEROeJ7QoxIoRgKDiP_sDIDrC_2nQu1bIQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@safarivestment",
+                        "authorChannelId": {
+                            "value": "UCnN5CQmuyDflEeMrdHIDzrQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 10,
+                        "publishedAt": "2026-07-03T04:09:53Z",
+                        "updatedAt": "2026-07-03T04:09:53Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "78aLArpc8qbioJBaFOVNLyG4DeE",
+            "id": "UgyOyMQuFRuKCgFoPDN4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "TMUVF3WAm0_zKBdGVZcxHM53IvI",
+                    "id": "UgyOyMQuFRuKCgFoPDN4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "What colorway is this? Country? Sooo nice!!! I want!!!",
+                        "textOriginal": "What colorway is this? Country? Sooo nice!!! I want!!!",
+                        "authorDisplayName": "@chinopapi678",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/rzKUhwMlN3vZcjcpppGSQtNXDhEn5g7h5T1vn903ySMv1dvWfEU7hllZj9qgvxBcyo7poVF3CQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@chinopapi678",
+                        "authorChannelId": {
+                            "value": "UCgk0rDzyX5BskpIxTce9HOA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-07-03T02:44:26Z",
+                        "updatedAt": "2026-07-03T02:44:26Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "O9PrE0f9XBeSgA1yFD5-fb3jaAk",
+            "id": "UgwGMtEU7G1P0i7X79h4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "EvZFM08aNSfkAs3Eef9V865yLmU",
+                    "id": "UgwGMtEU7G1P0i7X79h4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "You gonna run or just bounce around ?",
+                        "textOriginal": "You gonna run or just bounce around ?",
+                        "authorDisplayName": "@tommyguns9780",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ne2glMxJhJ6kRRXuoPYLR27ThvvRjR6s9MOZjjPsvKWKU=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@tommyguns9780",
+                        "authorChannelId": {
+                            "value": "UC9NpffckgjH5KVltehFaUSQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-07-03T01:14:05Z",
+                        "updatedAt": "2026-07-03T01:14:05Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "MmCwQ7O4O8ilK0xBvRNOhkH5QOU",
+            "id": "UgzKGqeRNgJgsccDVzp4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "LWgmxgwISPzoxQZi9A41gcKCbYE",
+                    "id": "UgzKGqeRNgJgsccDVzp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "That’s the perfect color",
+                        "textOriginal": "That’s the perfect color",
+                        "authorDisplayName": "@I5N123",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/uSapAjYybTYQqaB9_vEWtRL7Jo9rmDoiXz7_Zh4vfTE50fHhdWdK7qTRBIDe2EKJ7oPMe1OH=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@I5N123",
+                        "authorChannelId": {
+                            "value": "UCepcA5-F3VdLUn-bbIRcolg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 43,
+                        "publishedAt": "2026-07-02T20:46:24Z",
+                        "updatedAt": "2026-07-02T20:46:24Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Xp2mRLbzKFJfoJyTWaHBj1LVc1c",
+            "id": "UgwjTZ2ZZN0j6HsIENV4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "unrxckny32k2W9VoznBR51OfbOM",
+                    "id": "UgwjTZ2ZZN0j6HsIENV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "Congrats bro, where did you get this colorway?",
+                        "textOriginal": "Congrats bro, where did you get this colorway?",
+                        "authorDisplayName": "@DoomX99",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lhxxpv4m1RpvA0td7fGptq8rdPmqZms8wbCS-0les=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@DoomX99",
+                        "authorChannelId": {
+                            "value": "UCkq4kjCdnPvQA3JMGSOaqNw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 46,
+                        "publishedAt": "2026-07-02T13:24:56Z",
+                        "updatedAt": "2026-07-02T13:24:56Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 4,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "i_4snsn4nmdONdT2uP6qG2iC11w",
+            "id": "UgwwlUt-WqioOap2hlR4AaABAg",
+            "snippet": {
+                "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                "videoId": "cgUGjXxELYE",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "5QzUJlBevxNkWNDtEv6mq6mzvsw",
+                    "id": "UgwwlUt-WqioOap2hlR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCMyLF2nvYFPtiWcWZ5anzyA",
+                        "videoId": "cgUGjXxELYE",
+                        "textDisplay": "Colour is beautiful but cleaning them would be a challenge.",
+                        "textOriginal": "Colour is beautiful but cleaning them would be a challenge.",
+                        "authorDisplayName": "@CzytaczPospolity",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/8Rnr0V4bS7CUxteV4BVmDRcAzAsXG6db9N7YThMNt1L1LizWfTnOfWz8dDehbccE7r47z0oIGg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@CzytaczPospolity",
+                        "authorChannelId": {
+                            "value": "UCgr7Oo2GsvyBSu3rjQeAtQQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 162,
+                        "publishedAt": "2026-07-02T12:21:58Z",
+                        "updatedAt": "2026-07-02T12:21:58Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 9,
+                "isPublic": true
+            }
+        }
+    ]
+}

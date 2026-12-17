@@ -1,0 +1,16 @@
+WEEK 2 PROJECT REPORT
+Total videos: 40
+
+Videos collected by brand:
+brand
+nike      10
+adidas    10
+puma      10
+asics     10
+
+Average views by brand:
+brand
+adidas    605165.4
+asics     586336.1
+nike      236548.3
+puma      369767.5

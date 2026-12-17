@@ -1,0 +1,656 @@
+{
+    "kind": "youtube#commentThreadListResponse",
+    "etag": "Ii7fXSP5L2J4ygp6u-C2RgqYrd8",
+    "pageInfo": {
+        "totalResults": 19,
+        "resultsPerPage": 100
+    },
+    "items": [
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Ip6042QSX3sXk5gdC_mc1F-eRfE",
+            "id": "UgzFjb3L12ivHaxM96F4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "z5HU_LqQCYcq0-pS_j1p9ecz66o",
+                    "id": "UgzFjb3L12ivHaxM96F4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Sir mene red tape flow plus se 10 km 48 minutes me clear Kiya 😊..\n2k k andar accha shoes bataiye",
+                        "textOriginal": "Sir mene red tape flow plus se 10 km 48 minutes me clear Kiya 😊..\n2k k andar accha shoes bataiye",
+                        "authorDisplayName": "@roshansharma5273",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/IznvfoCpJJsDcKrwMm0jRWAOkqXdWoVItqfyy1IHYaZxYGH0aQ2hC7D0jQe0MJx3LSMWFTcO=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@roshansharma5273",
+                        "authorChannelId": {
+                            "value": "UCe-VgT0DjdFV2WcPPH6OOcA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-25T08:08:19Z",
+                        "updatedAt": "2026-11-25T08:08:19Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "2cT4HLup4DY1yk6Q9XqCTz_O6cQ",
+            "id": "Ugyx2KmcOFXX2HmoCyt4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "mVPo8ab9qgA1TS_rQdnWC8USPBg",
+                    "id": "Ugyx2KmcOFXX2HmoCyt4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Please suggest me best comfort shoe with great heel cushion , I have plantar fasciitis so I want a good cushion shoe i have a budget of 4-10k I want value for money product",
+                        "textOriginal": "Please suggest me best comfort shoe with great heel cushion , I have plantar fasciitis so I want a good cushion shoe i have a budget of 4-10k I want value for money product",
+                        "authorDisplayName": "@vaibhav8478",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/JDHFmd5S21k3JEgIfbYllg05oCDDvSX8fcwLGBtFVfHRoNyoZ9jnC2sWhy8Y03Z3AqUFuZfCGg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@vaibhav8478",
+                        "authorChannelId": {
+                            "value": "UCJz6YEvr3Mt1czsyxrUDnqw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-23T05:03:50Z",
+                        "updatedAt": "2026-11-23T05:06:08Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "QNaU_SYsYeLGLyLMi3VCwzTISa8",
+            "id": "Ugyo8wS2eoEZO-yetmt4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "NhbtYEPqtYuLBytLRLEOrLtIUSA",
+                    "id": "Ugyo8wS2eoEZO-yetmt4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Asian hypertension 15 and 16 review plz 😢",
+                        "textOriginal": "Asian hypertension 15 and 16 review plz 😢",
+                        "authorDisplayName": "@moryagrafix",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mHmuU06D7d5sBRgDRpRTvVd8vsSTtRz8SeQaLfhG4HVx1vDFIuKij6U4A3NXKz4jBOYA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@moryagrafix",
+                        "authorChannelId": {
+                            "value": "UCMivvo5gZwmsRKicQhSSizA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-21T15:05:05Z",
+                        "updatedAt": "2026-11-21T15:05:05Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "r_uRdccakJfViletIjq4U7gAfNw",
+            "id": "UgzD7_mIL37sAJulBPd4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Y-NZnS3tBQM-dPA1iXoPzcg91uE",
+                    "id": "UgzD7_mIL37sAJulBPd4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Ethan running shoes",
+                        "textOriginal": "Ethan running shoes",
+                        "authorDisplayName": "@sidvexplayz",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/-wljW5k72Z5YwPIenQtVWqnNz1fvWau9cmpAlnaOthS9gukVjId3EAnGditbRT3JRlMDUzVY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@sidvexplayz",
+                        "authorChannelId": {
+                            "value": "UC8p8Bv9CjFscQtdc7JUVevQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-21T09:34:55Z",
+                        "updatedAt": "2026-11-21T09:34:55Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Pm6AFxNt2PV85xWsgyoH8dIcOXI",
+            "id": "Ugy3ThpjdqPk9k7xItJ4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "dTjVi221CH8q0EwkksBOh3syfDU",
+                    "id": "Ugy3ThpjdqPk9k7xItJ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Ethan running shoes pe video banao please",
+                        "textOriginal": "Ethan running shoes pe video banao please",
+                        "authorDisplayName": "@sidvexplayz",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/-wljW5k72Z5YwPIenQtVWqnNz1fvWau9cmpAlnaOthS9gukVjId3EAnGditbRT3JRlMDUzVY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@sidvexplayz",
+                        "authorChannelId": {
+                            "value": "UC8p8Bv9CjFscQtdc7JUVevQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-21T09:34:41Z",
+                        "updatedAt": "2026-11-21T09:34:41Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "9V0UVZwDgtWAEezS9iM-6rHmbV4",
+            "id": "UgzoOTiSs6JApuqnnth4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "jcWd_8Bc9AjOE6YRtngKr5bNAG0",
+                    "id": "UgzoOTiSs6JApuqnnth4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "How is the red tape flow plus non plated version that u review few months back, for daily routine walking and tour walking all day.",
+                        "textOriginal": "How is the red tape flow plus non plated version that u review few months back, for daily routine walking and tour walking all day.",
+                        "authorDisplayName": "@AayushRaj-d2x",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k489dbUjVHiavMXCVBLGMHjuZ1MbGhFgMATRJyE25ZAk1KhQl3s6Hf7REnBDXFhbKjBA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@AayushRaj-d2x",
+                        "authorChannelId": {
+                            "value": "UCVwhNsuIp7-D2_i22N9DCGA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-20T14:10:58Z",
+                        "updatedAt": "2026-11-20T14:10:58Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "LsFEIjGyD0u4UGQ6mz8psjQzc98",
+            "id": "Ugwl_xdOCdPAcunRtZp4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "SZESXronTwk9FuODwCBxmI8Sf8Q",
+                    "id": "Ugwl_xdOCdPAcunRtZp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Just sharing my personal experience after ordering multiple Nike and Asics shoes from both their official stores and third-party sellers on Flipkart, Myntra, tata (especially during BBD/Diwali sales). There is a night-and-day difference in build quality.\nThe heavily discounted ones have noticeable finishing flaws and weak glue bonding on the outsole. I even compared the same Nike model bought at three different price points (heavy discount, medium discount, and full price), and the quality scaled directly with the price—the cheapest one had the poorest build, while the official full-price pair had top-notch finishing. Always inspect carefully if you're buying during mega sales.",
+                        "textOriginal": "Just sharing my personal experience after ordering multiple Nike and Asics shoes from both their official stores and third-party sellers on Flipkart, Myntra, tata (especially during BBD/Diwali sales). There is a night-and-day difference in build quality.\nThe heavily discounted ones have noticeable finishing flaws and weak glue bonding on the outsole. I even compared the same Nike model bought at three different price points (heavy discount, medium discount, and full price), and the quality scaled directly with the price—the cheapest one had the poorest build, while the official full-price pair had top-notch finishing. Always inspect carefully if you're buying during mega sales.",
+                        "authorDisplayName": "@proindia3283",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/6suvTKGvUNsy5N1C2IUT_c0Ilp7-_oSadKKrnfj1gn23arbrEe8n9Fj2j1msbXQRSeStZsq_IM4=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@proindia3283",
+                        "authorChannelId": {
+                            "value": "UC4COVjiby2KMjb-gGaislqw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-20T04:41:39Z",
+                        "updatedAt": "2026-11-20T04:41:39Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ZGinPFummYHz6xPyRl_Jl46Azag",
+            "id": "Ugy_2xMsB4LGIQ7g3Y14AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "C7sSpmp3qSjaa_rdQdRMDaGlGEg",
+                    "id": "Ugy_2xMsB4LGIQ7g3Y14AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "How's buying supernova rise 3 after using downshifter 14 for almost 500kms at 5700\n\nPlease reply",
+                        "textOriginal": "How's buying supernova rise 3 after using downshifter 14 for almost 500kms at 5700\n\nPlease reply",
+                        "authorDisplayName": "@lavishh709",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ko8-v5_XMJDtK9bC7TspJyqLHmTLkTIgcT8ELsccdRy1faeMgdwhj7fF2Gx7u0XxrVKbryDy=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@lavishh709",
+                        "authorChannelId": {
+                            "value": "UC6vMvuBBMsn2-wG3IbtTS0g"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T19:36:19Z",
+                        "updatedAt": "2026-11-19T19:36:19Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "aU4cKB90uztMmGBE4PYKolRN-bw",
+            "id": "UgwXPyjw86xTjYowQqB4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "srGFVgyMboacK9_7khRdSxEgJ_A",
+                    "id": "UgwXPyjw86xTjYowQqB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "A little off topic , how's qiaodan leili 2.0 ? It's available for around 8k on plug market and looks like a decent super trainer @JOGGERSJOURNAL",
+                        "textOriginal": "A little off topic , how's qiaodan leili 2.0 ? It's available for around 8k on plug market and looks like a decent super trainer @JOGGERSJOURNAL",
+                        "authorDisplayName": "@uthastocode",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/NA2rmTLw-yPV9x7yV_u5kv20uu0j0wb_QzU9kROeUecVR1oI86ZBQ89JKGkcawlKB-nTRVfPHcE=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@uthastocode",
+                        "authorChannelId": {
+                            "value": "UC-6sRb9xxrA89fIaMU2wIWQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T15:56:35Z",
+                        "updatedAt": "2026-11-19T15:56:54Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ng-Ri_u_DDZ6xoWitTi-ptK_Ow4",
+            "id": "UgxwX7Ca4CmcJxqoDeN4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "r0xXCpaGNjOR89lQ3Ps9jldI9Bc",
+                    "id": "UgxwX7Ca4CmcJxqoDeN4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Downshifter is shit, I have wide feet, its hard as hell and incomfortable",
+                        "textOriginal": "Downshifter is shit, I have wide feet, its hard as hell and incomfortable",
+                        "authorDisplayName": "@shaurya9260",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kED9OOIk9BNaB9CvV_d2BqqeLnQtGABXTdYW0c5pYvacY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@shaurya9260",
+                        "authorChannelId": {
+                            "value": "UC9dnE-Mxv4FT6oZmOV_1xYw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T15:37:32Z",
+                        "updatedAt": "2026-11-19T15:37:32Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "1IhrlIqdwigLOIoiEnTWb-99NnU",
+            "id": "Ugw7N5AZcIqhv_zg9ad4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "lF1pPkfylrGM2TsN3N0jD4pWq1s",
+                    "id": "Ugw7N5AZcIqhv_zg9ad4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Vegam vs Downshifter 14 vs Revolution 8 which one is best all rounder dear🫶",
+                        "textOriginal": "Vegam vs Downshifter 14 vs Revolution 8 which one is best all rounder dear🫶",
+                        "authorDisplayName": "@TrueChannel-IND",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/y_UiMkHYR-VMoAAFz35p1Lc56xmSiJQ30DgyIsHAZk99XQ6Snb3Z6rWa8UAvE-58F-hoGIczLA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@TrueChannel-IND",
+                        "authorChannelId": {
+                            "value": "UCHdaRyM-zxk2U2KFmKwz_OQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T14:44:45Z",
+                        "updatedAt": "2026-11-19T14:44:45Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "AGzLZOm245rOmpM7kUydavS6odA",
+            "id": "UgxmZZfZc_HcSFgOfSp4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "6BXhP0Uw6STUPDd4GUycyPtnFhI",
+                    "id": "UgxmZZfZc_HcSFgOfSp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Next review of adidas zenboost+",
+                        "textOriginal": "Next review of adidas zenboost+",
+                        "authorDisplayName": "@MdWasim-lc8rb",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_llIUvJ4xI8akdadQwo904MdSrNYmFGd9JIHmp1mnc=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@MdWasim-lc8rb",
+                        "authorChannelId": {
+                            "value": "UCGckP9qJOs7gwUgD7u82FlQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T13:07:57Z",
+                        "updatedAt": "2026-11-19T13:07:57Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "zKlJHbhkflESU5ZT1_cBmnr1YlA",
+            "id": "UgwiBarPdk2UJ02Asal4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "IPzct7n_0gZLQfbVLVaYU0_3hl0",
+                    "id": "UgwiBarPdk2UJ02Asal4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Adidas ka Supernova Ease 2 isi ke aas paas aata hai - wo kaisa hai inke comparison mei?",
+                        "textOriginal": "Adidas ka Supernova Ease 2 isi ke aas paas aata hai - wo kaisa hai inke comparison mei?",
+                        "authorDisplayName": "@emperorbushido",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/2i0vLyRsPCa727rTxr9Zaf0ocAKlxCklRKZGEdJUO7f504QX0V6Ve5QcezSISWWXVEEf_IMh0g=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@emperorbushido",
+                        "authorChannelId": {
+                            "value": "UC_UfCZAyfL33ay7i5WUPkxg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T12:49:23Z",
+                        "updatedAt": "2026-11-19T12:49:23Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "nfDkuY-SCPnR73EcVtukyVMR4xc",
+            "id": "UgwBbn10pffqoShYFfd4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "EVrfVM70lI8fMlE5soiTIxsp51M",
+                    "id": "UgwBbn10pffqoShYFfd4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "It's वेगम् ✅ not विगम् ❎\nवेगम् = Pace",
+                        "textOriginal": "It's वेगम् ✅ not विगम् ❎\nवेगम् = Pace",
+                        "authorDisplayName": "@vivaannmodi",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kq7_L9c615T4Klj6mupZb4crgBGskEKASkthv4_CXGjWe16RiPpO6dqQMQ1C5V7tBaWQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@vivaannmodi",
+                        "authorChannelId": {
+                            "value": "UCxoTK12_Ru8yJKcNXa588vA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-11-19T12:37:53Z",
+                        "updatedAt": "2026-11-19T12:38:37Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "yzsyg4gjy_L1I1QoPXHhtd5TdPs",
+            "id": "UgyY6MAHRQ2_7kC8LzZ4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "KUaV901gCsj0vaGXJv3D9YpPUm0",
+                    "id": "UgyY6MAHRQ2_7kC8LzZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Puma glidepacer pro review  please sir",
+                        "textOriginal": "Puma glidepacer pro review  please sir",
+                        "authorDisplayName": "@HiranyaBarman-p4h",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lL3a2p2kIBbgir_m-rckUr5pkGbwR1ycPtuGmQT3WUuLmQz_5O7czOh4UrUqhwiCJ0IA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@HiranyaBarman-p4h",
+                        "authorChannelId": {
+                            "value": "UCov_1_J0DFpCM4x-qnXFI8w"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T12:33:50Z",
+                        "updatedAt": "2026-11-19T12:34:08Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "aDO5ibycRtCGyah7yJbvGTQKIso",
+            "id": "Ugwcy-2ypP2IOTvr6LZ4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "tBuKChodhfF148d2j2YKyyj0YMM",
+                    "id": "Ugwcy-2ypP2IOTvr6LZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "in last video i asked to recommend best shoes for full marathon under 5k but you recommended expenses shoes all are  above 6k and some above 10k ( i have to buy urgent, can't wait for sale or discount),give 3-4 option so that i can buy accordingly to availability now\npls reply 🙏🙏🙏🙏",
+                        "textOriginal": "in last video i asked to recommend best shoes for full marathon under 5k but you recommended expenses shoes all are  above 6k and some above 10k ( i have to buy urgent, can't wait for sale or discount),give 3-4 option so that i can buy accordingly to availability now\npls reply 🙏🙏🙏🙏",
+                        "authorDisplayName": "@ANANDKUMAR-ot3es",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nHNmhgK4mtwlkvbYzWQNsHe7dvV4nJKisK6SmVW8O7u9Pa8T0cWxyinae9f8_eisKzEw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ANANDKUMAR-ot3es",
+                        "authorChannelId": {
+                            "value": "UCj5nsdhLqCQkkgfq9dTczFA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-11-19T12:17:46Z",
+                        "updatedAt": "2026-11-19T12:27:04Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "2-uQcMsuo_SNKwKQb2G7b3glYAI",
+            "id": "UgwGZGUpItdtSFHBFYl4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "5zTVhLmYUGh2Rv8Wfji0HO_FFto",
+                    "id": "UgwGZGUpItdtSFHBFYl4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "hey! i am looking to finalise my shoe for upcoming marathon , tho slow runner (sub 4 target). own magmax 2, zoomfly 6 and supernova rise 3. which is more suitable to pick in my case. pls help",
+                        "textOriginal": "hey! i am looking to finalise my shoe for upcoming marathon , tho slow runner (sub 4 target). own magmax 2, zoomfly 6 and supernova rise 3. which is more suitable to pick in my case. pls help",
+                        "authorDisplayName": "@rohankataria5745",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kB8KD0Xf23MbKwGTISGz0R_Ce-YDtY6h68ERxty_0eVRI=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@rohankataria5745",
+                        "authorChannelId": {
+                            "value": "UCvZ9jxav2riHF93oLMYUu7Q"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-11-19T12:09:44Z",
+                        "updatedAt": "2026-11-19T12:09:44Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "tnQlKXegyMkcaElJm91C1kGBQVM",
+            "id": "UgwkInefHKyATCPcXV14AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Savvb8Q2s-R1vBmuAYXX5tMg-0U",
+                    "id": "UgwkInefHKyATCPcXV14AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Kinda off topic from the vid\nBut my Campus Forrst has recently lost its rebound and now I'm looking for a new daily shoe\nShould I go for the new redtape flow plus or up my budget and get something like the yoho catapult?",
+                        "textOriginal": "Kinda off topic from the vid\nBut my Campus Forrst has recently lost its rebound and now I'm looking for a new daily shoe\nShould I go for the new redtape flow plus or up my budget and get something like the yoho catapult?",
+                        "authorDisplayName": "@fwight19",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/u1_JMcC551gALDXNlJMVJpPURWJk-vZSbO1KXAJM3IsYxhLSuHenktfq7DhNh90esg1WqETq1g=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@fwight19",
+                        "authorChannelId": {
+                            "value": "UCF19Id0CJW2Hrf4bm6ePLBA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-11-19T11:47:42Z",
+                        "updatedAt": "2026-11-19T11:47:42Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 4,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "CDMAcGJmdR0UITaBr5uWU3pJqGI",
+            "id": "Ugxv9GdhodoORi_UHTJ4AaABAg",
+            "snippet": {
+                "channelId": "UCvEi3atohidUonSTq38huQQ",
+                "videoId": "BeGpccSAUmY",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "zXW2Fz9O9rvIx8IxoBz33JxiVd8",
+                    "id": "Ugxv9GdhodoORi_UHTJ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCvEi3atohidUonSTq38huQQ",
+                        "videoId": "BeGpccSAUmY",
+                        "textDisplay": "Dono hi babut hard bottom hai not for daily run",
+                        "textOriginal": "Dono hi babut hard bottom hai not for daily run",
+                        "authorDisplayName": "@chandanadhikari6406",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_llli3-oVk4uBi1iEP2kD1z3AJ2rEVh33KYbYUob73pk1w3=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@chandanadhikari6406",
+                        "authorChannelId": {
+                            "value": "UCVwEXkalN4d5j4UrJQmrGHw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-11-19T11:30:36Z",
+                        "updatedAt": "2026-11-19T11:30:36Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        }
+    ]
+}

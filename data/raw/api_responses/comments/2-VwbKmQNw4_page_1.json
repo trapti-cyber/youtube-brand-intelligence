@@ -1,0 +1,2696 @@
+{
+    "kind": "youtube#commentThreadListResponse",
+    "etag": "0IyVTwL8G9zaRKgPInaRFnB2nB8",
+    "pageInfo": {
+        "totalResults": 79,
+        "resultsPerPage": 100
+    },
+    "items": [
+        {
+            "kind": "youtube#commentThread",
+            "etag": "deVL1U83h1V0TvLv1w7JdlQsRQ0",
+            "id": "Ugwi_G_BFigTTOguESt4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Su2aeGoeUiAwttBnPLesEOMlGFU",
+                    "id": "Ugwi_G_BFigTTOguESt4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Is DNE4 really PEBA? I thought ATPU???",
+                        "textOriginal": "Is DNE4 really PEBA? I thought ATPU???",
+                        "authorDisplayName": "@leszaleonardo6688",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mOkJZHaSVKnjP2ZBYCX_ere2JX67bRckItXF5ZShsln9E=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@leszaleonardo6688",
+                        "authorChannelId": {
+                            "value": "UCKVrBMKTv4BQ0MfR8SeORCw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 19,
+                        "publishedAt": "2026-05-06T22:06:14Z",
+                        "updatedAt": "2026-05-06T22:06:14Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ttWi8pW4BLhF-Ej5MDtoeeFf24c",
+            "id": "Ugy5k29mmDee-DictK14AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "VObrtpp_jG2y65MWUnPUroYwo5E",
+                    "id": "Ugy5k29mmDee-DictK14AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I just like that they don't look like Minecraft (Adidas) or just utterly goofy (Asics).",
+                        "textOriginal": "I just like that they don't look like Minecraft (Adidas) or just utterly goofy (Asics).",
+                        "authorDisplayName": "@emell7025",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/bWSbpf8lhN4_A8BLues2NpZIrma7XkRWkRZW1UoRoDkK2tCvmbvbezkVIyLutRjyZzwOSTKo=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@emell7025",
+                        "authorChannelId": {
+                            "value": "UCF_YmRQTvfWp1YY9UlBHNYw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-09-03T17:47:42Z",
+                        "updatedAt": "2026-09-03T17:47:42Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "AN3MxEqW8tXc3A6kFtum1pXXmcc",
+            "id": "UgzW-gAN-fMPVrDvmU54AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Wo69dehKKfpShZTCg2ZZOsRD8u0",
+                    "id": "UgzW-gAN-fMPVrDvmU54AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "pure is missing",
+                        "textOriginal": "pure is missing",
+                        "authorDisplayName": "@Madebytomten",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mB0AEzuPBnHUnbJ05Kn6OFC0GWil99rk2mq0C8tMcOp8jSTPBxtIYFzdnOER1R9KYpvA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Madebytomten",
+                        "authorChannelId": {
+                            "value": "UC_PU4ou6MMmwirZ-9yBE32Q"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-08-29T17:32:39Z",
+                        "updatedAt": "2026-08-29T17:32:39Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "AIiI3oB1yiwXlA8vLXMNSitvZ0Q",
+            "id": "Ugw-QGss3j944KJtTi94AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "GzDVqlsSiJvaZI2BKiucy2g1TlU",
+                    "id": "Ugw-QGss3j944KJtTi94AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "hi, do you recommend these shoes for walking-all-day situation? considering buying one comfortable shoe, puma magma and nike vomero (plus/premium) are on the list. thanks for anyone replying me and have a good day.",
+                        "textOriginal": "hi, do you recommend these shoes for walking-all-day situation? considering buying one comfortable shoe, puma magma and nike vomero (plus/premium) are on the list. thanks for anyone replying me and have a good day.",
+                        "authorDisplayName": "@limartin9717",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nZiDLeJybnGX8oe_lfnG4_SgAF_84nnfXO47xAMxljiG4=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@limartin9717",
+                        "authorChannelId": {
+                            "value": "UCDUYJwV7O3oKaPkNY78mtGQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-08-21T18:12:36Z",
+                        "updatedAt": "2026-08-21T18:12:36Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "VsdeDwXzjPFNdJYjUnsIeX83IGw",
+            "id": "UgzP-P5s29DUG4jbF9V4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "A6JZ652OKA7HbbR9a2_vaISQZgs",
+                    "id": "UgzP-P5s29DUG4jbF9V4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "how about daily use ..a bot of everything however majority time ..this would be for office purpose ?",
+                        "textOriginal": "how about daily use ..a bot of everything however majority time ..this would be for office purpose ?",
+                        "authorDisplayName": "@ashishkandpal7107",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mvvZ1oSfaEYQNxwc_UjKk-yjQxGjp-F2yp2hvizZ-dV3A=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ashishkandpal7107",
+                        "authorChannelId": {
+                            "value": "UCGT1DmJ3B3CiQC2d0L7KT3A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-07-27T14:35:16Z",
+                        "updatedAt": "2026-07-27T14:35:16Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "uD9cStBf61DdlJiPyZrhwMwGtS4",
+            "id": "UgzLBOSiBXZSH5GjHWN4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "MuzOXisNUNjQXjq3ZFhmmOrRB9M",
+                    "id": "UgzLBOSiBXZSH5GjHWN4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Which one of these would you rotate out for the new Dev Pure? Velocity or Dev 4 seem like somewhere I’d slot that in, but wondering your opinions on it. (Unless you go into that in your Dev Pure Review? Haven’t watched it yet 😅)",
+                        "textOriginal": "Which one of these would you rotate out for the new Dev Pure? Velocity or Dev 4 seem like somewhere I’d slot that in, but wondering your opinions on it. (Unless you go into that in your Dev Pure Review? Haven’t watched it yet 😅)",
+                        "authorDisplayName": "@CheezeWhizzz",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/mG_GQbRfWDIaup5uZ3CulzKTzJh8F6lw9jZjeO5ZefHZr_2C3M1T8gpmaFXas_AHxi9pPm-L2Q=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@CheezeWhizzz",
+                        "authorChannelId": {
+                            "value": "UCu7xfMWgihRq3_oVMt3AWlg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-06-10T11:04:50Z",
+                        "updatedAt": "2026-06-10T11:04:50Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "fx_4op_9heB-ExuJl3XGur5X6Ow",
+            "id": "Ugxi9mWhlNwKo0U2vud4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "CiDNjc50SXsfOjNGobWulCoI3U4",
+                    "id": "Ugxi9mWhlNwKo0U2vud4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "There’s a new puma FWD 10kilometer shoe, right?",
+                        "textOriginal": "There’s a new puma FWD 10kilometer shoe, right?",
+                        "authorDisplayName": "@Chessmasteclass",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/B_hJU4FdqDAEEpDKx_zv0qW0CPjI6MmPFv2sicl7K75WrSzh8btlPP1qDL2mxuFMS_YxWO_A_GY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Chessmasteclass",
+                        "authorChannelId": {
+                            "value": "UCPrbr5ItzqtP_255UDhc_RA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-06-05T05:15:43Z",
+                        "updatedAt": "2026-06-05T05:15:43Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "25Kvslfx3LwSyB5xQtSASjd4ywQ",
+            "id": "UgytVq_tZf10IkygF6B4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "aP-H0dpirUwepGqYXQbCwrx61rk",
+                    "id": "UgytVq_tZf10IkygF6B4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "My favorite running shoe brand for the last few years.",
+                        "textOriginal": "My favorite running shoe brand for the last few years.",
+                        "authorDisplayName": "@EJB3III",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_niZZbLXubWe3FSDsYOPxeo5Npar1sAKmd4Snl7p_I=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@EJB3III",
+                        "authorChannelId": {
+                            "value": "UCOUBSXI34ZYDp8ydRfondWw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-06-02T22:15:40Z",
+                        "updatedAt": "2026-06-02T22:15:40Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "kDP2LVTBhQ6vrIB0A3_HcX4kukw",
+            "id": "UgxSOOCjZWtGmIp50ax4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "PGIJsEcfu59g5X1OVsOzbdsngeE",
+                    "id": "UgxSOOCjZWtGmIp50ax4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Is the puma DN4 suitable for 5k race days ??",
+                        "textOriginal": "Is the puma DN4 suitable for 5k race days ??",
+                        "authorDisplayName": "@qwertyki9367",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mEZpeWPBNhiqv7Nsl6XI8TkuMFWy6o2HsoROyeH6ZGta4=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@qwertyki9367",
+                        "authorChannelId": {
+                            "value": "UC7Azxjwz39qrySiXItCzJlw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-27T12:11:27Z",
+                        "updatedAt": "2026-05-27T12:11:27Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "vEDBLPMTZdsuorthdGjmg1IqVek",
+            "id": "UgxAKqNwZRGCnboFm5t4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "79Dj_gQn3g1HaLjGveJkIsbHPuA",
+                    "id": "UgxAKqNwZRGCnboFm5t4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I’m glad Puma has managed to not mess up the Velocity Nitros… great shoes!!!",
+                        "textOriginal": "I’m glad Puma has managed to not mess up the Velocity Nitros… great shoes!!!",
+                        "authorDisplayName": "@RobR-m2x",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kgeb3tvIBGrdY-IdjHykSG-MSKpwcehWUAO3_O6TXPgadO46BAk4RkoG8qNgXDJBfHxg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@RobR-m2x",
+                        "authorChannelId": {
+                            "value": "UC7RaiCrZKjbUeAtO_ObgfXQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-24T18:22:15Z",
+                        "updatedAt": "2026-05-24T18:22:15Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "S-cY9_Xbk2CDOk9-qM9Hhtzspds",
+            "id": "Ugyjj-Ex-Zs7qBWJOut4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "wrn5zuygvxd4Cg460dfFJmg6mOY",
+                    "id": "Ugyjj-Ex-Zs7qBWJOut4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "dear @kofuzi be honest, do you have the new PURE already in testing? :D",
+                        "textOriginal": "dear @kofuzi be honest, do you have the new PURE already in testing? :D",
+                        "authorDisplayName": "@Mr89Dimik",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mJEAR6qrWdDjN6n__s7NHcqqZVOB8sOQIOLvzagrnILcA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Mr89Dimik",
+                        "authorChannelId": {
+                            "value": "UCEnbtuWO71Dm8LwlwGckH0A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-18T11:24:07Z",
+                        "updatedAt": "2026-05-18T11:24:07Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 5,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "MTO01oLHuvbQWSG3ygFlxy-Rd3U",
+            "id": "Ugz-0iMEP3XR7uGtM1B4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "nuTBV9WVQZjQg7mAy_3W28paIZk",
+                    "id": "Ugz-0iMEP3XR7uGtM1B4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "That’s an absolutely killer 4 shoe rotation that you narrowed down to! I don’t think any brand can do it better. I feel like even the 3 shoe rotation gives a person everything they need and more. Take your pick of race shoe and it would work for everyone.",
+                        "textOriginal": "That’s an absolutely killer 4 shoe rotation that you narrowed down to! I don’t think any brand can do it better. I feel like even the 3 shoe rotation gives a person everything they need and more. Take your pick of race shoe and it would work for everyone.",
+                        "authorDisplayName": "@BradGuth2688",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k6E7UTsF655DeERRis1BYvl8uSsF973x_Fdovm3dYObcg6BnyGOi5TiYl_QS1VWQCHTQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@BradGuth2688",
+                        "authorChannelId": {
+                            "value": "UC1IlmtzWbt92JEzfGmHpPPg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-13T16:40:54Z",
+                        "updatedAt": "2026-05-13T16:40:54Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Ktlp1kZDXVVUEuF9fTv8CXhCsfY",
+            "id": "UgxEvSxkNQQ5iTshS1h4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Qi1jcYyBKghvAN7lIbfcVF9_eSc",
+                    "id": "UgxEvSxkNQQ5iTshS1h4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Foreverrun 2 and Deviate Elite 4 are my favorite shoes right now. I wanted to love the Velocity but the fit did not work well for me. Thanks for the video!",
+                        "textOriginal": "Foreverrun 2 and Deviate Elite 4 are my favorite shoes right now. I wanted to love the Velocity but the fit did not work well for me. Thanks for the video!",
+                        "authorDisplayName": "@michellesoutrunning",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/WGezLZzRSI-EqctsxbEZm2vFDtmlXPUAVcCZh5Pnb6EG9aLqjE-Egh-YzZZ5uCLS_6GmqMCa=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@michellesoutrunning",
+                        "authorChannelId": {
+                            "value": "UC6CL64h1Z4chrqfyJpBYmdQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-13T14:18:44Z",
+                        "updatedAt": "2026-05-13T14:18:44Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "2sU-aqq24iYvCskRithfvYBsl4Q",
+            "id": "UgzQZCT1RaMLfzoM-iZ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "IHjj8KrYBBWaTg2F0QqkNMfya04",
+                    "id": "UgzQZCT1RaMLfzoM-iZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "My rotation is Magmax and DN2 and have the magnify 2 as well",
+                        "textOriginal": "My rotation is Magmax and DN2 and have the magnify 2 as well",
+                        "authorDisplayName": "@jlhuk52",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ltG5Vixvi3d0Yh00mrIlUB2on93_zWY8hkMojmBpX9mvBiNJjt4vNgL5Rn8XCPf9bnFg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@jlhuk52",
+                        "authorChannelId": {
+                            "value": "UCZLwlz_dhhPlX9V21BB8v9A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-11T10:39:39Z",
+                        "updatedAt": "2026-05-11T10:39:39Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "eiHKAEbPNxykV91Syt9k4nhKxZc",
+            "id": "UgwMeSh3a8s0pdByBdZ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "HFfgH7IFQIP9_Ei6FInZL6cY4MY",
+                    "id": "UgwMeSh3a8s0pdByBdZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "man puma naming is so confusing",
+                        "textOriginal": "man puma naming is so confusing",
+                        "authorDisplayName": "@michaelorlain4262",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kf4soCrVn0mBQsErIYLs_aTf8LNAc5iGnq_TMmLedmQKw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@michaelorlain4262",
+                        "authorChannelId": {
+                            "value": "UCQsSaJ_xVFEezEYdNai4ptA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-10T14:06:30Z",
+                        "updatedAt": "2026-05-10T14:06:30Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Prmr-jl5BcqTjJweVI9twHRp0J8",
+            "id": "UgzbMkkKa2pj3urVnN14AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "F43fEIMi2EO4wpTWZ3mjDgjD_w4",
+                    "id": "UgzbMkkKa2pj3urVnN14AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Puma❤",
+                        "textOriginal": "Puma❤",
+                        "authorDisplayName": "@АндрейОрлов-э4р",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ny7st1locAcgG0EnCWcJW7oeYW3ZC-sZa2hyH_DB95KmoBHLpA2nIDXEkXj_G1s4LdoIA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9%D0%9E%D1%80%D0%BB%D0%BE%D0%B2-%D1%8D4%D1%80",
+                        "authorChannelId": {
+                            "value": "UCEIJo04FcMtEOEPN6zTPhhg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-10T04:48:24Z",
+                        "updatedAt": "2026-05-10T04:48:24Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "G7zvDdKTbd2Hle5GzOUTRu-8Bqg",
+            "id": "UgxIxPm_POLR0BT1OMd4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "_txMiXVFW21jFiF9qgXVjgjhxLk",
+                    "id": "UgxIxPm_POLR0BT1OMd4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Just before Xmas the Magnify 3 suddenly disappeared from Puma's lineup here in Europe.\n I actually contacted Puma about it & they were VERY cagey, so much so that we got into an argument because they wouldn't be transparent in their reply. \n I managed to get a vague reply from them after 5+ emails, culminating in me still not knowing why the Magnify is still available in the USA, yet NOT in Europe, imho that sucks, because it's a great trainer.....\nSo PUMA have you pulled it from your lineup here in Europe or not!?????",
+                        "textOriginal": "Just before Xmas the Magnify 3 suddenly disappeared from Puma's lineup here in Europe.\n I actually contacted Puma about it & they were VERY cagey, so much so that we got into an argument because they wouldn't be transparent in their reply. \n I managed to get a vague reply from them after 5+ emails, culminating in me still not knowing why the Magnify is still available in the USA, yet NOT in Europe, imho that sucks, because it's a great trainer.....\nSo PUMA have you pulled it from your lineup here in Europe or not!?????",
+                        "authorDisplayName": "@Kkorkykatt",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l56ftUPGefVkN8dArNSgzVfWKJgencfgEqd7O1NNYUCvk=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Kkorkykatt",
+                        "authorChannelId": {
+                            "value": "UCH21coK5WJf4aMmwGyuyPKw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-09T15:58:31Z",
+                        "updatedAt": "2026-05-09T16:01:34Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "dQYv1CEXo_qzTA9BQF0lqjbpzY4",
+            "id": "UgyPvU_Iv3EWj9WoaWd4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "pp8JP1Lv2YYuxqJ-uRrqQmyXCEw",
+                    "id": "UgyPvU_Iv3EWj9WoaWd4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Possibly the brand with the best running shoe rotation right now. 👍🏻",
+                        "textOriginal": "Possibly the brand with the best running shoe rotation right now. 👍🏻",
+                        "authorDisplayName": "@Johnnydodgin",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/iJzpyw1KvajCukEi6DOo9L1z9JzEtHXHavfxqpJ3wvVQxi5Vq26z4KZnxS9QwhdNmd0XSnWW=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Johnnydodgin",
+                        "authorChannelId": {
+                            "value": "UCr5VQxI0dA_56nTuuuGkP4g"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-05-09T14:39:54Z",
+                        "updatedAt": "2026-05-09T14:39:54Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "FKmLbIprFEt2jZgKPPtBVf81Upk",
+            "id": "Ugy82DcuvxI46mOGv494AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "87RmK6usnWJCD721UC7KC62e9Zc",
+                    "id": "Ugy82DcuvxI46mOGv494AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Awesome video as always - I have tended away from Puma recently because I have been having a lot of fun in some other brands, but maybe its time to grab one of these again.",
+                        "textOriginal": "Awesome video as always - I have tended away from Puma recently because I have been having a lot of fun in some other brands, but maybe its time to grab one of these again.",
+                        "authorDisplayName": "@ksteege",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lIyzHW7Pg_X4K4SProaVBAO_V1k0XLqN1e1_KqcYwZku4=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ksteege",
+                        "authorChannelId": {
+                            "value": "UCBstBiAgmuRhgx46T_rX2YQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-08T14:51:22Z",
+                        "updatedAt": "2026-05-08T14:51:22Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "0FgkUwDMYaxD6WJgkXqDSSeO3SE",
+            "id": "Ugzrl57nJcU_RbBwU6d4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "7yBz8P5gjyf9QtMuHSRO0ZP8kzY",
+                    "id": "Ugzrl57nJcU_RbBwU6d4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Fabulous design ❤😊",
+                        "textOriginal": "Fabulous design ❤😊",
+                        "authorDisplayName": "@Alexis-po1eg",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nzf_38osY0eh7aPQbfKu6wRof-DTAs7pSaNm9ZMqGPUJFfWyS5SFzzSHFBOz2qGsV8gw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Alexis-po1eg",
+                        "authorChannelId": {
+                            "value": "UCZ5bStwBoqWdR_uVkt2FGlA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-08T08:36:25Z",
+                        "updatedAt": "2026-05-08T08:36:25Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "NgDn3eVJdqj5xaPinlIyBNjjqck",
+            "id": "Ugw6TRekcPmdgbxSelp4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "pOSYszdjVwekQd999xt1GhujI6Q",
+                    "id": "Ugw6TRekcPmdgbxSelp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Can you wear a Marathon shoe as a actual running shoe, for example 400m 200m 100m?",
+                        "textOriginal": "Can you wear a Marathon shoe as a actual running shoe, for example 400m 200m 100m?",
+                        "authorDisplayName": "@ZekeBeTrill",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nDuaa24lYocs8nd2oe4MPmuU4bMD3-VXXJJG9KCWjCsT8=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ZekeBeTrill",
+                        "authorChannelId": {
+                            "value": "UCt8r8qKjEYCaaVTHGtsXdKQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-08T07:58:28Z",
+                        "updatedAt": "2026-05-08T07:58:28Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 3,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "mXTetH99uECSgQFhn0Plg8eGpBc",
+            "id": "Ugwp9E7JaQmy3PPexax4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Lf_6s-ON1_LUoIxjZmGpv5Pru7s",
+                    "id": "Ugwp9E7JaQmy3PPexax4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I was disappointed with the Puma Deviate Nitro 2 because of early sole separation, probably due to it being dead stock. Still, I gave Puma another chance, and now the Puma Deviate Nitro 4 is my favorite, alongside the Puma Velocity Nitro 3 and Puma Magnify Nitro 3.",
+                        "textOriginal": "I was disappointed with the Puma Deviate Nitro 2 because of early sole separation, probably due to it being dead stock. Still, I gave Puma another chance, and now the Puma Deviate Nitro 4 is my favorite, alongside the Puma Velocity Nitro 3 and Puma Magnify Nitro 3.",
+                        "authorDisplayName": "@mickm8331",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/cgJGAQXspFBAltp7LgSHwXrOA9Gr3hqkRJKFqIyDoIpwKy_oo5vyL90EawG85bHhQnEPY7IKW3M=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@mickm8331",
+                        "authorChannelId": {
+                            "value": "UCPAe1eQL74CdshOS1D4eMtA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-08T06:40:35Z",
+                        "updatedAt": "2026-05-08T06:40:35Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "DkN_hSUA0AGaoOA2tSz-_3WijSY",
+            "id": "Ugz16QHZObhxtZ0VJvx4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Zq8snVULkFba_LCAgwulIqiMu1w",
+                    "id": "Ugz16QHZObhxtZ0VJvx4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Are you giving out some of these shoes?  I believe you must have thousands and thousands of different elite running shoes in your collections lol...",
+                        "textOriginal": "Are you giving out some of these shoes?  I believe you must have thousands and thousands of different elite running shoes in your collections lol...",
+                        "authorDisplayName": "@qqsxza",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nGkRNdo7eQkdhGLUXJA-M_m8Dax2OXOCOOMisdsns=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@qqsxza",
+                        "authorChannelId": {
+                            "value": "UCH-ev3pu32u7fQMQEyRrgpQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T23:29:27Z",
+                        "updatedAt": "2026-05-07T23:29:27Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "b0ld0gIxQZmpV74EFwewEGpIdHU",
+            "id": "UgwTR61OrjRj_Y7GQIl4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "oRfWkhnRuKu7oa1-K8ykp19IpmE",
+                    "id": "UgwTR61OrjRj_Y7GQIl4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Alonside Asics, easily the 2 more complete/solid shoe lineups from top to bottom.",
+                        "textOriginal": "Alonside Asics, easily the 2 more complete/solid shoe lineups from top to bottom.",
+                        "authorDisplayName": "@kaprikornian1",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kn9mwok3y9lKpLpjAeDQVvj8Ifbk5N9UB5MrsEm-g=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@kaprikornian1",
+                        "authorChannelId": {
+                            "value": "UCvIFrFpuXj0kl_PHXLHzYXg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T21:12:23Z",
+                        "updatedAt": "2026-05-07T21:12:59Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "q9MzbAn_GSelKhmdRYmoBXjWw-g",
+            "id": "Ugxjo6JKF8e6CPK4wrJ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "GFOYqI-jUzBY-p0Wh987IB8Yasc",
+                    "id": "Ugxjo6JKF8e6CPK4wrJ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I heard so many great things about the MadMax v1. The reviews of the newer version have been kind of muted. Are other highstack but fast shoes just a little better? The MadMax has kind of been on my wish list.",
+                        "textOriginal": "I heard so many great things about the MadMax v1. The reviews of the newer version have been kind of muted. Are other highstack but fast shoes just a little better? The MadMax has kind of been on my wish list.",
+                        "authorDisplayName": "@silvermandavid",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nuOSTf7BxxRra1oqzyBHHxzrb6oj7sNraMt_XNwYE=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@silvermandavid",
+                        "authorChannelId": {
+                            "value": "UClBAOPJ-f7YiZ5cFZuPnXMQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-07T20:52:49Z",
+                        "updatedAt": "2026-05-07T20:52:49Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Ekl-0lj4yhpTYgMwLdRQD--qK_Y",
+            "id": "UgwYM0LoeSWmGUnyDYJ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Fenza765ck366xAZiT8pooKFkto",
+                    "id": "UgwYM0LoeSWmGUnyDYJ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "With hot, humid summer days coming up, would you say the Magnify is breathable? I have Deviate Nitro 3 Elites and those are sooo fun to run in and hope the Magnifys would be just as breathable.",
+                        "textOriginal": "With hot, humid summer days coming up, would you say the Magnify is breathable? I have Deviate Nitro 3 Elites and those are sooo fun to run in and hope the Magnifys would be just as breathable.",
+                        "authorDisplayName": "@kpicha",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k-3h929BsLt3TXxay1cnUvonZh-Z4aZDFlg_0DS1otng=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@kpicha",
+                        "authorChannelId": {
+                            "value": "UC8lfEWmsNroWE-7JmA_hZ-w"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-07T18:34:53Z",
+                        "updatedAt": "2026-05-07T18:34:53Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ZIs23OksxtPQcbNlbQ_ggPVCx-o",
+            "id": "UgyMK-j3D1eNSi_xfsh4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "KvZX-wQ--LqUO2mJe4nAPOMdo9U",
+                    "id": "UgyMK-j3D1eNSi_xfsh4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "i've been working on that crossover race turn too",
+                        "textOriginal": "i've been working on that crossover race turn too",
+                        "authorDisplayName": "@ouisequitur",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/pp8IQEoqJjZn1WK_E42KXA77jBi0Hm_wCm4fxOj5uIqgxQkOMYZIMpgILiI8YxeQtzWpGLpDNrA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ouisequitur",
+                        "authorChannelId": {
+                            "value": "UCaY6Jeye7bSD6BYShPI6-Qg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T15:51:55Z",
+                        "updatedAt": "2026-05-07T15:51:55Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "KlfiFu79KORq2fkn9y7SfT_c1eg",
+            "id": "UgxzyCt9pkBloERkTCp4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "naEOiQTG2EfdINNwfnZgk5UaoSo",
+                    "id": "UgxzyCt9pkBloERkTCp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "One of the things I really appreciate about Puma is how clear this line-up is. I get really annoyed by brands who have chaotic ranges of shoes. I like the idea of having an entire rotation from one brand (in the sense that their fit/drop/geometry/midsole feel etc. is pretty consistent across the entire range) because then you know what you're getting.",
+                        "textOriginal": "One of the things I really appreciate about Puma is how clear this line-up is. I get really annoyed by brands who have chaotic ranges of shoes. I like the idea of having an entire rotation from one brand (in the sense that their fit/drop/geometry/midsole feel etc. is pretty consistent across the entire range) because then you know what you're getting.",
+                        "authorDisplayName": "@philipwood7673",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lztYQM8hZMb30HM27AKb11BTsR6Psawm7LcCW0-AZOIAs=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@philipwood7673",
+                        "authorChannelId": {
+                            "value": "UCwGQuZBw7mLl4hU17Jxh5lg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-05-07T15:24:20Z",
+                        "updatedAt": "2026-05-07T15:24:20Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "bGKRLnyG-hLghrvTw4rbDBV759M",
+            "id": "Ugw-eTLJynX-ehn9DzF4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "M-xfdJdfTROW7M1wtQyvDPKBZLw",
+                    "id": "Ugw-eTLJynX-ehn9DzF4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I got Velocity Nitro 3 and Deviate Nitro 3, very good combo",
+                        "textOriginal": "I got Velocity Nitro 3 and Deviate Nitro 3, very good combo",
+                        "authorDisplayName": "@TG1417",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lm_zOZN6FVCMC9XEgozZJNxopPmyd0qspJwRJFxH0emdOvBN8EgbvmEsBy4G2A8EPFaA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@TG1417",
+                        "authorChannelId": {
+                            "value": "UC6vKVaXGbUbDrN5KZ2JfxtA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-07T15:06:42Z",
+                        "updatedAt": "2026-05-07T15:06:42Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "5NEjCvGlf3whBlCABV9-Vf7L5DY",
+            "id": "UgxCDPXEBdHqmyszouh4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "jzIHe3eZDecLiRBsZaN5LGWyodU",
+                    "id": "UgxCDPXEBdHqmyszouh4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "2 more shoes in lineup - foreverrun 2 and fast fwd elite 2",
+                        "textOriginal": "2 more shoes in lineup - foreverrun 2 and fast fwd elite 2",
+                        "authorDisplayName": "@ebayer1980",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nQo954oXs1q-sveMObAUNkUX6wNIn2D-gzR9nxLCs=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@ebayer1980",
+                        "authorChannelId": {
+                            "value": "UC0pY-jJuLwSLz3eYqWzeX0w"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T12:55:19Z",
+                        "updatedAt": "2026-05-07T12:55:19Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "LWb7PhaMVcpIwfbIrPLXAs_53Gs",
+            "id": "UgwpWwX0OPo_80M4Qah4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "wD0nOOYcTqSxMwVphi1zXuyHonA",
+                    "id": "UgwpWwX0OPo_80M4Qah4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Yes!!!! The 2026 shoe guide i was waiting for",
+                        "textOriginal": "Yes!!!! The 2026 shoe guide i was waiting for",
+                        "authorDisplayName": "@RxNForever",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/SVS4-z8LMw7uSROVqw51n8PfGakyrZBVObTGubjnsWCQBHtG-Mf3s00i8c8-bDToNUj-Firrjg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@RxNForever",
+                        "authorChannelId": {
+                            "value": "UCfm4vlAaudghLA30EWRJIDA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T12:25:53Z",
+                        "updatedAt": "2026-05-07T12:25:53Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "y1gUfygEVaEAePqQ4G3dkoqFe1w",
+            "id": "Ugwoi8HG6LLmld1liGR4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "_uGkdkqh1uNiQzi-9PDt91wJ21Q",
+                    "id": "Ugwoi8HG6LLmld1liGR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I've just picked up a pair of Magnify 3's this week; crazy good price at £70 here. I'm looking forward to running in them.",
+                        "textOriginal": "I've just picked up a pair of Magnify 3's this week; crazy good price at £70 here. I'm looking forward to running in them.",
+                        "authorDisplayName": "@SandhuAndreas",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lPTDi18Fnz_Add7hBorkXfuHs_udug845k2Cq6fS0CJg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@SandhuAndreas",
+                        "authorChannelId": {
+                            "value": "UCHrx6xJmSo5vzIY48VjmoYQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-07T11:46:41Z",
+                        "updatedAt": "2026-05-07T11:46:41Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "0RhAPftAA2sFHfIT7PBmh7DvINo",
+            "id": "Ugy5EExNqGLa-mtDxQR4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "PvJKRkCMHn8KtW1CSoZQt4rcP1k",
+                    "id": "Ugy5EExNqGLa-mtDxQR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Hey Kofuzi, I have been loving Puma for some time, but especially their current lineup looks very tempting. You have probably hear about their recent lawsuit from the US athlete. Do you have any thoughts on that?",
+                        "textOriginal": "Hey Kofuzi, I have been loving Puma for some time, but especially their current lineup looks very tempting. You have probably hear about their recent lawsuit from the US athlete. Do you have any thoughts on that?",
+                        "authorDisplayName": "@Kosciejas",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_n7417ek-18wzJI3ZENBm0JLEsWrCcksbQ7WKdHv1tzFUdXjGULqP2rM3Knc8d3lEC4qw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Kosciejas",
+                        "authorChannelId": {
+                            "value": "UCQ25iwJa9AZZem1Oqb0YFyw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T11:41:45Z",
+                        "updatedAt": "2026-05-07T11:41:45Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "SAcAYhHExJmS_jJ8-Cp-Csfvzes",
+            "id": "UgxteIahYlJ8e_hjA9d4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "AwYAhhcIK9e3GZfLs0SDhdKfAV8",
+                    "id": "UgxteIahYlJ8e_hjA9d4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The Velocity is just a beautiful shoe",
+                        "textOriginal": "The Velocity is just a beautiful shoe",
+                        "authorDisplayName": "@mathiassyland1222",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kQf7KO913qEaG-8poY96QswNrPhcZ97yONilanGA0=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@mathiassyland1222",
+                        "authorChannelId": {
+                            "value": "UC7BcZKauYSboIwwObcsq4SA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T11:19:17Z",
+                        "updatedAt": "2026-05-07T11:19:17Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "sZKWJEy9Pd-Bdj0be9hi7ukKZDs",
+            "id": "UgwatC8aTftGKm_C0Nh4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "v1Mdbp4UOxJ_fN8YAxIkaRcm8WU",
+                    "id": "UgwatC8aTftGKm_C0Nh4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The Magnify 3 is one of my favorite shoes for daily running, I only reach for the Superblast 2 when I go past 25km or have considerable amounts of speed inside of the run. I'm close to 750km on my pair and while starting to look for a second pair of them I found them to be not listed on the Puma website anymore, perhaps they are being discontinued? Would be really bummed if that is the case.",
+                        "textOriginal": "The Magnify 3 is one of my favorite shoes for daily running, I only reach for the Superblast 2 when I go past 25km or have considerable amounts of speed inside of the run. I'm close to 750km on my pair and while starting to look for a second pair of them I found them to be not listed on the Puma website anymore, perhaps they are being discontinued? Would be really bummed if that is the case.",
+                        "authorDisplayName": "@panicbuildgod",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m6QHHg_DFWd87EKYrUeADeSf8WvmP6jw908pvwEH06f_9H=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@panicbuildgod",
+                        "authorChannelId": {
+                            "value": "UC455WNPchJIqO95Mphz7Lvg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T08:39:40Z",
+                        "updatedAt": "2026-05-07T08:39:40Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "PxokZjDllfMpTrL4FKlbtS1TI44",
+            "id": "Ugxhk0QgdLnrRAHU1pV4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "cGJ-S8Y_Kd0X2ouOHHu0yE6fNd8",
+                    "id": "Ugxhk0QgdLnrRAHU1pV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Magnify all day long",
+                        "textOriginal": "Magnify all day long",
+                        "authorDisplayName": "@mjblocker025",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/TNcNL99V8_mt_vr6WG6D_UZoCJGYF1CcHtx9Y-cIUxgLD0NcusHsUycZadd7XFI1DOFgOi-cNeM=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@mjblocker025",
+                        "authorChannelId": {
+                            "value": "UCSzPnzds7qWWYDPzzx-eHXw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T07:29:27Z",
+                        "updatedAt": "2026-05-07T07:29:27Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Aj7MKX7S0BwLYTn0CY0bZYU0PTM",
+            "id": "Ugzkn-DmOgdKF3ckDWl4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "64vq4cbuKZwpRDdUDSROj1Fyc2M",
+                    "id": "Ugzkn-DmOgdKF3ckDWl4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Saucony now???",
+                        "textOriginal": "Saucony now???",
+                        "authorDisplayName": "@svssvs9848",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nTb1kxuIVxq9QHW46qiVYDOT9tgIrGu8fDY79yRGB1SJU=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@svssvs9848",
+                        "authorChannelId": {
+                            "value": "UCxh2wgds9bqCFyCoeY2hC0Q"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T07:10:10Z",
+                        "updatedAt": "2026-05-07T07:10:10Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "eoaQlXQSix3g8yJ90gw24LaIahc",
+            "id": "Ugx1qvbicyaUrFf2G2Z4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "TSvXuB1U0xwqpf-YeuLOujfeiPA",
+                    "id": "Ugx1qvbicyaUrFf2G2Z4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "nice shoes ",
+                        "textOriginal": "nice shoes ",
+                        "authorDisplayName": "@BabaReplica-lisamay",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/V7zk4J3MRif8S-3nOk995kka9yCFo2zA9lHXFuNlNNU4pXNI-IJnfCz2KnbWyVGFo1hx1PC0yg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@BabaReplica-lisamay",
+                        "authorChannelId": {
+                            "value": "UCZfKI4DLw0lukMJPRdP8EZw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T05:53:18Z",
+                        "updatedAt": "2026-05-07T05:53:18Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "xif4YZCd30CXQo8kHWi10bQb25Q",
+            "id": "Ugw3NV4Ab_meCchYPFN4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "kQMm6QuBF_Wst6ZJjD1DENbCsOw",
+                    "id": "Ugw3NV4Ab_meCchYPFN4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I love these videos man!\n\nOn a sidenote, are you reviewing the new Saucony stuff? (paramount max, endorphin elite 3, triumph 24)",
+                        "textOriginal": "I love these videos man!\n\nOn a sidenote, are you reviewing the new Saucony stuff? (paramount max, endorphin elite 3, triumph 24)",
+                        "authorDisplayName": "@topografer",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kiW9SergH5bBJbbgUhDPx22t5pzEtmsG5_NQ1ed80=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@topografer",
+                        "authorChannelId": {
+                            "value": "UCtGXsCb_BUE87tpTwjVm9Jw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T05:51:08Z",
+                        "updatedAt": "2026-05-07T05:51:08Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "MiV9m1mQ7wxWmGf78U_uwwLdWfw",
+            "id": "UgzitDQCBM6OF6oItPp4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "-lnHHb4D4MQjG5cA43KjLd5Na8s",
+                    "id": "UgzitDQCBM6OF6oItPp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Je n' aime que les carbones chez puma, je ne me risquerais pas à essayer autre chose dans cette marque. Chaussures de trail ? Pas de choix et moyen (voyage nitro). J' adore la semelle extérieure. Vous pouvez presque faire du trail tellement elles sont adhérentes (hormis fast nitro : une savonnette). Tendance à tailler juste aux orteils, dommage. C est la raison pour laquelle je n' achète plus cette marque",
+                        "textOriginal": "Je n' aime que les carbones chez puma, je ne me risquerais pas à essayer autre chose dans cette marque. Chaussures de trail ? Pas de choix et moyen (voyage nitro). J' adore la semelle extérieure. Vous pouvez presque faire du trail tellement elles sont adhérentes (hormis fast nitro : une savonnette). Tendance à tailler juste aux orteils, dommage. C est la raison pour laquelle je n' achète plus cette marque",
+                        "authorDisplayName": "@eagle63-94",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ErIuIbNzzzEm5LpEPcXkZXg_XpkbDWRKoq-nO8qqYXch35mTB2kRlnc0PvS9ppS7CN1t4mTaEg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@eagle63-94",
+                        "authorChannelId": {
+                            "value": "UCEprPXyDpgq2a9NbNoBJVxQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T04:46:39Z",
+                        "updatedAt": "2026-05-07T04:46:39Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "94KZmlMRvIaTOuB8K86GgmUzdq4",
+            "id": "Ugy3ZnfsVpnOryZrOcR4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "AFXTUHqYKqL4SyhjU1v-b-LDg28",
+                    "id": "Ugy3ZnfsVpnOryZrOcR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Go Magnify",
+                        "textOriginal": "Go Magnify",
+                        "authorDisplayName": "@AndruIAO",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/P-CxFHQ3BCmmesZDHpq-Azt5ftI_PXKqBQ21klvpTENy7XuPmPIJi5cNkevXGAe0v6e1rIMmXA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@AndruIAO",
+                        "authorChannelId": {
+                            "value": "UCQ8aPDUr_BStpAbDsfCdLMQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T01:57:15Z",
+                        "updatedAt": "2026-05-07T01:57:15Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "haWs1RRmkNcm--bX5hGpu1p7OnQ",
+            "id": "UgwJ0qKN56G9JMsiRB14AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "ZSt0UdMlHFGkNpa2ct52PvJW-z8",
+                    "id": "UgwJ0qKN56G9JMsiRB14AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "🎉Track Dogs love Fast R3! We've had great luck with the Velocity 3 trainers through this past horrid winter... great grip for all conditions!🐕🐕",
+                        "textOriginal": "🎉Track Dogs love Fast R3! We've had great luck with the Velocity 3 trainers through this past horrid winter... great grip for all conditions!🐕🐕",
+                        "authorDisplayName": "@sealeyebee",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kl5xYvDdX-1SCxqMw1lq-t8xdz7dThGvZAZpXxYyk=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@sealeyebee",
+                        "authorChannelId": {
+                            "value": "UCKmiPgX7uXe7i2UFiH6JAYA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T01:01:17Z",
+                        "updatedAt": "2026-05-07T01:01:17Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "emJZb1k0NvEfn_nutcnd_ufoONA",
+            "id": "UgwX5HcGMO8s5BW2Mn14AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "rbhCx4EMGXmfq4DkdB-BOeqj3Cg",
+                    "id": "UgwX5HcGMO8s5BW2Mn14AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Runs on VN's\nEyeing on  a Magnify",
+                        "textOriginal": "Runs on VN's\nEyeing on  a Magnify",
+                        "authorDisplayName": "@mylesgalos6465",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m_Vl4aqivhjSnHkwr38cW17h-8SQlLkyDeXFRyftc=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@mylesgalos6465",
+                        "authorChannelId": {
+                            "value": "UCIBLt-3EKDyiw2xoFwtEx_A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T00:40:20Z",
+                        "updatedAt": "2026-05-07T00:40:20Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "pkFaiAAP4Jh0TFxk_b9ty4QsIuk",
+            "id": "UgwqzvsH6ZJ7m0pjIet4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "X4pi9u4OW_sV1ZcFnCBSbYvYLMo",
+                    "id": "UgwqzvsH6ZJ7m0pjIet4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "For a backyard ultra on light trail and gravel, would you recommend the Magmax 2 or Magnify 3?",
+                        "textOriginal": "For a backyard ultra on light trail and gravel, would you recommend the Magmax 2 or Magnify 3?",
+                        "authorDisplayName": "@bendrainville7952",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lZ7EF_tzm1YlyImbyUKXDJrHAtfVO6RaDlFdn2qXY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@bendrainville7952",
+                        "authorChannelId": {
+                            "value": "UCWqDN2Ly_QydAyatwuJSU9Q"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-07T00:12:58Z",
+                        "updatedAt": "2026-05-07T00:12:58Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "f3KNFJlq_62d_m_wFQnRcp_F7Sw",
+            "id": "Ugyn8-KQYWnddKWK7Ql4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "gssfX8Z4RG6biVXacYu_qx7XRvo",
+                    "id": "Ugyn8-KQYWnddKWK7Ql4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The magnify finally getting it's time to shine!!!! my favorite puma shoes!!",
+                        "textOriginal": "The magnify finally getting it's time to shine!!!! my favorite puma shoes!!",
+                        "authorDisplayName": "@runsalmon",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/KkW8au_ZnGOeBWDEOMGqF0g2IX5OrCxqukSIKXIWhIj9V7ac8c0qg95xasUEkKhC9LC6l-nSqmU=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@runsalmon",
+                        "authorChannelId": {
+                            "value": "UCixdEKuUy4hlvaJ_kWWPz5w"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 12,
+                        "publishedAt": "2026-05-07T00:12:07Z",
+                        "updatedAt": "2026-05-07T00:12:07Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "iJVhznE14-Ym4eHIlNryiOfoAZs",
+            "id": "UgxvMSQtUjOGygTyRU14AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "cp-3gYF3g7IhXSoS5CTLrrG-feE",
+                    "id": "UgxvMSQtUjOGygTyRU14AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The MN is definitely not a max cushion shoe, i think that would be the MagMax",
+                        "textOriginal": "The MN is definitely not a max cushion shoe, i think that would be the MagMax",
+                        "authorDisplayName": "@JohnWesonga",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m6ylauGFgXxAnB9MYo68yb0jupJS5fxZACcIcIzGve6iaB=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@JohnWesonga",
+                        "authorChannelId": {
+                            "value": "UCMjnhOwbZTb57uQwHD627vQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T23:46:43Z",
+                        "updatedAt": "2026-05-06T23:46:43Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 3,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "h6pep_APZr8XNne5ov1ZXd4GBDE",
+            "id": "Ugwgr7JGQlCVvKrqF3V4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "7yUrn45KDtBBlLFY8Zt1eKsz9cE",
+                    "id": "Ugwgr7JGQlCVvKrqF3V4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "grabbed the magmax og for 70 euro or so, I'm so glad I took it",
+                        "textOriginal": "grabbed the magmax og for 70 euro or so, I'm so glad I took it",
+                        "authorDisplayName": "@delaimo13",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nPHiRodiy1hUkzbnur7tq6XTXhbaYqhFADcZGk0ZWBMAU=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@delaimo13",
+                        "authorChannelId": {
+                            "value": "UCOmry8x29j5imgz9mCwn_-A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T23:40:21Z",
+                        "updatedAt": "2026-05-06T23:40:21Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "9u1vTjxKdSC0ceRM-HEjfrSbTF8",
+            "id": "UgxJVwLLNzvTM4mrQJ94AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "th4JyFxpA8M_fUKriAd6lVbAFp0",
+                    "id": "UgxJVwLLNzvTM4mrQJ94AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I like how “streamlined” the Puma lineup is. Most of the shoe fills a specific archetype (except the racing shoes). It just does something for my silly little nerdy brain.",
+                        "textOriginal": "I like how “streamlined” the Puma lineup is. Most of the shoe fills a specific archetype (except the racing shoes). It just does something for my silly little nerdy brain.",
+                        "authorDisplayName": "@scalyscallion",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/JNcQxiS0WWFt8p1WZVpf1tMgkzr_HFMHPaUmvTjJn5ORur6RRLakGLJhe-RHzujWA3QtXj6M=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@scalyscallion",
+                        "authorChannelId": {
+                            "value": "UCUIPOp7pQHysjDdO99EsmpQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 16,
+                        "publishedAt": "2026-05-06T23:33:45Z",
+                        "updatedAt": "2026-05-06T23:33:45Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ZIfz01T7_b9l6coZIAaZh2y_ITY",
+            "id": "UgwiuNOnvtI-7zNo1hB4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "NWd8KhHMLjJXf9HaaTK1XzUs7iM",
+                    "id": "UgwiuNOnvtI-7zNo1hB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "A thousand thanks to Coach KO for including thoughts on shoes for heel strikers. Big Cheers!!! PS: Miss the run club due to work, but will join soon. PPS: Just placed an order for Puma Elite 4. Thanks!!!!",
+                        "textOriginal": "A thousand thanks to Coach KO for including thoughts on shoes for heel strikers. Big Cheers!!! PS: Miss the run club due to work, but will join soon. PPS: Just placed an order for Puma Elite 4. Thanks!!!!",
+                        "authorDisplayName": "@rajkumarraosinhji1397",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nWaNsn-jK0bOse_wJ6arknRKkjpBGIy6RfGaJlCq8=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@rajkumarraosinhji1397",
+                        "authorChannelId": {
+                            "value": "UCQ9f4s9HZDy6Y7Uhh-SYSEA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-06T23:33:10Z",
+                        "updatedAt": "2026-05-06T23:35:20Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "t0o8nK3n5_gSKwQD_sm8QPti6mY",
+            "id": "UgxMlePDKC30MuO0-y54AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "_kD4NDyV8QqWYbM31gnqSLZucW8",
+                    "id": "UgxMlePDKC30MuO0-y54AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I find Pumas hard to find if you want to try before you buy. (Suburban Denver)",
+                        "textOriginal": "I find Pumas hard to find if you want to try before you buy. (Suburban Denver)",
+                        "authorDisplayName": "@Carlos72797",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m78DdlsWWvmpGRenTKRj5dyx43YKJUKDCcZYFbqUs=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Carlos72797",
+                        "authorChannelId": {
+                            "value": "UCF_ICRSJsCgOs8jRSUro10g"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T22:29:24Z",
+                        "updatedAt": "2026-05-06T22:29:24Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "na6oS5wZgW9cu2o2LwgajZEfT5I",
+            "id": "UgwZSpaw2NWJc0srd4N4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "6zsjIlTGZMsKw2fMZ4BozEZhDAs",
+                    "id": "UgwZSpaw2NWJc0srd4N4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I feel puma is sooooo underrated, my fav brand atm with asics\nLol my fav rotation is the opposite of kofuzi one, im a midfoot striker and i love the DE4 for both race and speedwork (pretty shure the midsole is ATPU and not Peba) velocity 4 as daily trainer and mag max for long run and recovery",
+                        "textOriginal": "I feel puma is sooooo underrated, my fav brand atm with asics\nLol my fav rotation is the opposite of kofuzi one, im a midfoot striker and i love the DE4 for both race and speedwork (pretty shure the midsole is ATPU and not Peba) velocity 4 as daily trainer and mag max for long run and recovery",
+                        "authorDisplayName": "@francesconeri1998",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/U6aUKgy5k1Qp2-igieP5bnP903j9s2YBl0lL_6g51fGo3idd45qovUHQAf1Pr9fenZLp-M4ggA=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@francesconeri1998",
+                        "authorChannelId": {
+                            "value": "UC0xfDCHvAXx0DRR9DRpZrmQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-05-06T22:27:35Z",
+                        "updatedAt": "2026-05-06T22:40:08Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "CzzxtRkGbCtSRi4JbtMHIqMFYaA",
+            "id": "UgweGDfTWGRfm1QXLVp4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "0mTNsGU8z4bflemPgIBKCtpe49U",
+                    "id": "UgweGDfTWGRfm1QXLVp4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Felt like when Saucony came out with endorphin speed that was the turning point for that brand in 2020ish\n\nThen in 2024-25 puma has the nitro elite and that’s brought them back to life ..seems like everything they make now is  so loved",
+                        "textOriginal": "Felt like when Saucony came out with endorphin speed that was the turning point for that brand in 2020ish\n\nThen in 2024-25 puma has the nitro elite and that’s brought them back to life ..seems like everything they make now is  so loved",
+                        "authorDisplayName": "@Jared01114",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mE7pCP4KoXkSwUcaKyux9LaieRWvTnnNSzdG4MwaMWmw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Jared01114",
+                        "authorChannelId": {
+                            "value": "UCbT5nNARVrIfp5xrpbFnlOA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-05-06T22:07:18Z",
+                        "updatedAt": "2026-05-06T22:07:18Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "wwKDqqEXptaHaZON48uTvOC0fFg",
+            "id": "Ugz-LpTrIpn9l9YEgzZ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "CT5DmEEv75fVBcNoNj8Pl-PXXxs",
+                    "id": "Ugz-LpTrIpn9l9YEgzZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Only Puma shoe I’ve ever ran in was the Velocity. Couple issue are, they seems to run a half size long. Never had this issue with other brands (nike, adidas, Asics, etc) and the other issue is more cosmetic. I like buying colorways where the foam isn’t default white and I’ve noticed the color only seems to be surface level and gets rubbed off after about two runs. Most other brands have the color all the way through the foam itself. Other than that the grip is amazing and handles workouts perfectly.",
+                        "textOriginal": "Only Puma shoe I’ve ever ran in was the Velocity. Couple issue are, they seems to run a half size long. Never had this issue with other brands (nike, adidas, Asics, etc) and the other issue is more cosmetic. I like buying colorways where the foam isn’t default white and I’ve noticed the color only seems to be surface level and gets rubbed off after about two runs. Most other brands have the color all the way through the foam itself. Other than that the grip is amazing and handles workouts perfectly.",
+                        "authorDisplayName": "@paolo9760D",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/J_J--KwwP3jj96WqnWM4KLz2rr8jU13RWTBuSpemDIsb369wV26aNu2KpXqbB-w6Rug08qt7Bw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@paolo9760D",
+                        "authorChannelId": {
+                            "value": "UCaNtRMHYcawkOk_-ieehWhw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-06T21:49:31Z",
+                        "updatedAt": "2026-05-06T21:50:32Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "phORai6v_CDKHiNKjljFwyXRl5U",
+            "id": "UgwTFYicexTmkFUvNFB4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "duSXQ7yBzKBsfIi_wrBhNUZotZQ",
+                    "id": "UgwTFYicexTmkFUvNFB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "This brand improved a lot, my favour now",
+                        "textOriginal": "This brand improved a lot, my favour now",
+                        "authorDisplayName": "@chray4287",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kw35W9XF1HGhj2IaOthuCViGDmEg3wKQQYKCsbrlM=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@chray4287",
+                        "authorChannelId": {
+                            "value": "UCXQpgks2jVsJfn73TE9DW1w"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-05-06T21:09:14Z",
+                        "updatedAt": "2026-05-06T21:09:14Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "XTjbsr_gZT2F8ZbfixLyY2yQnP8",
+            "id": "UgyeGrJGqw60InDmZWV4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "3MtTC-JtxTbn8uIxpiy9u6aLaCs",
+                    "id": "UgyeGrJGqw60InDmZWV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Absolutely adore my Magnify, used it over the winter for the majority of my runs",
+                        "textOriginal": "Absolutely adore my Magnify, used it over the winter for the majority of my runs",
+                        "authorDisplayName": "@akwk2712",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mggHH3HfMqKLvMFUxmMn7W0gXP1ID7eDSKMmbNaf4gtFY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@akwk2712",
+                        "authorChannelId": {
+                            "value": "UC9DD8kaaZnqgZEoj161Q-dw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-05-06T20:50:58Z",
+                        "updatedAt": "2026-05-06T20:50:58Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "kakUw4Q1HgSNo9U0loBv682bswg",
+            "id": "Ugzg2IEqE3V7eDMTicZ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "xypJAm3iuhckHFA6JM_fLB7Yp5Q",
+                    "id": "Ugzg2IEqE3V7eDMTicZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I love Puma, but i just didn't get on with Nitro Elite 4, just didn't have the magic for race day for me. Haven't tried the Fast R3 yet.",
+                        "textOriginal": "I love Puma, but i just didn't get on with Nitro Elite 4, just didn't have the magic for race day for me. Haven't tried the Fast R3 yet.",
+                        "authorDisplayName": "@JogOnGeorge",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/9607xRk8FtCM-HYMJIeVB_psfCrvS9Lnnr9D6SDhbCltJ_IQLQZjVXM1YWrpjW4ay_S08hpUOw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@JogOnGeorge",
+                        "authorChannelId": {
+                            "value": "UCQPEz7VkqyzishhmjwNRZkQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-06T20:33:45Z",
+                        "updatedAt": "2026-05-06T20:33:45Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "q2LN4n_aibUJqYnBMJIleyU8ti0",
+            "id": "UgxAzzm6RVlu5sLdib54AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "fxFk49v2X7aMYeOC6a7EQuJqgoo",
+                    "id": "UgxAzzm6RVlu5sLdib54AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Puma has very good products but sadly they don’t come in wide",
+                        "textOriginal": "Puma has very good products but sadly they don’t come in wide",
+                        "authorDisplayName": "@AbuSufyaan-i3w",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lImVEFshLCzwKPwsKil_wI44W3fLO5VgHisdM_-Jtm5ZMsPSMXFTRot9-tSU3zW38Ftw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@AbuSufyaan-i3w",
+                        "authorChannelId": {
+                            "value": "UCSGRWCXiamZEfLVQfqksz3A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T20:22:13Z",
+                        "updatedAt": "2026-05-06T20:22:13Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "TRWay0gupRCDMWYSxfnykv-n5Qc",
+            "id": "UgwY3SXe8zw5YQxnO5h4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "kIMzWVtQfustHb-qrORxWmARP_E",
+                    "id": "UgwY3SXe8zw5YQxnO5h4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The Fast R is awesome 👌🏼👍🏼",
+                        "textOriginal": "The Fast R is awesome 👌🏼👍🏼",
+                        "authorDisplayName": "@madridiguy1713",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lapFYLJeuSABW0kpcsG4zPbe0eRYr1rFdgbGykt1wrsQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@madridiguy1713",
+                        "authorChannelId": {
+                            "value": "UCMMqov13mGENNVUdxTPULHA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-06T20:22:09Z",
+                        "updatedAt": "2026-05-06T20:22:09Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "EtNuxTnGONCBaTR6Rz9c6tS5PVo",
+            "id": "Ugzk2r5v0hLxqpv6Mqx4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "dtHpCLQiCloBA7BFuICYCsXJ7oI",
+                    "id": "Ugzk2r5v0hLxqpv6Mqx4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Team Puma ❤🔥",
+                        "textOriginal": "Team Puma ❤🔥",
+                        "authorDisplayName": "@JDeezle21",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lX2ykmt2t0cXzvPOVp5HVQwB1IjY1SStAKjtiDb8IVvgt-=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@JDeezle21",
+                        "authorChannelId": {
+                            "value": "UCdTsFlo_IFQL5Axq3c0Zz4A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-05-06T20:21:51Z",
+                        "updatedAt": "2026-05-06T20:21:51Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "UQsc2TKPycUR4qTRzngZdetgNcY",
+            "id": "UgyT_12bg6qZdv930ft4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "_S5h78Nd7PnOji1u4ELxKkzFSoA",
+                    "id": "UgyT_12bg6qZdv930ft4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Did my First Marathon in DN2 and it was perfect. Fast, stable, nice race (beside it was a cold rain Race).\n\nPuma and hoka fits me best because of my skinny midfoot.",
+                        "textOriginal": "Did my First Marathon in DN2 and it was perfect. Fast, stable, nice race (beside it was a cold rain Race).\n\nPuma and hoka fits me best because of my skinny midfoot.",
+                        "authorDisplayName": "@scherry2900",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mqtbYbuVXgTqQbyZcbJCQXM4D7A26D6oTSDGElAlQ1mLY=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@scherry2900",
+                        "authorChannelId": {
+                            "value": "UCjWmD_BbnVLGaIuWf1v9Gng"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-05-06T20:16:53Z",
+                        "updatedAt": "2026-05-06T20:16:53Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "94Zpwa22Vz7Vpf8MhUciE2mlhI8",
+            "id": "UgzJ0M-Z_xtStrn87yR4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "tJW469ThShXKcn6YMHfIgWsiDHM",
+                    "id": "UgzJ0M-Z_xtStrn87yR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Evening all. The PD 4 all day. Like from Europe. Have a good week.",
+                        "textOriginal": "Evening all. The PD 4 all day. Like from Europe. Have a good week.",
+                        "authorDisplayName": "@Manuel_1492",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/1I-bc-xzBEXol3RRZMgKysIemC5CsHGm7_8_Hj4twKjccMxaH9PMb53qaVs3xOkNbJ-ws_cPAg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Manuel_1492",
+                        "authorChannelId": {
+                            "value": "UC6ZOh1we6ayL6NuT15dcj3A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-05-06T19:50:18Z",
+                        "updatedAt": "2026-05-06T19:50:18Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "CF3s5sMdYpsJGHbiLVKrYMg2Udo",
+            "id": "UgzUcePZPAEtbNObT1h4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "YKrWbmLs6rcNHlr29F7gc37L-5A",
+                    "id": "UgzUcePZPAEtbNObT1h4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Forever run!?",
+                        "textOriginal": "Forever run!?",
+                        "authorDisplayName": "@johnhuffman2993",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kTE1Dgdbbn83lmPz5rAMXyajI8VtjmLfwgQwNR6q0FPQ0=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@johnhuffman2993",
+                        "authorChannelId": {
+                            "value": "UCxMaMTrzfkPzJBFNyHlYxaA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-05-06T19:37:51Z",
+                        "updatedAt": "2026-05-06T19:37:51Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "6xgR3JNs9UnW8Eak-Icbza_QbcE",
+            "id": "UgxTEgPQ9_bLnn1_sMR4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "_8Cp9baOlSFAkeUqEozEfWe0ZMo",
+                    "id": "UgxTEgPQ9_bLnn1_sMR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Had one Puma shoe. Loads of hype online so I went for it. Got the Velocity v3. Absolute garbage 🗑.",
+                        "textOriginal": "Had one Puma shoe. Loads of hype online so I went for it. Got the Velocity v3. Absolute garbage 🗑.",
+                        "authorDisplayName": "@longshlongsilver293",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/5XM6Ky88u4ShJSlyAL8KLLnBVTtCZ6o2yBle5yua9K9ujf6enOLB98lR4EjjGDGMI-DhFjfxYxQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@longshlongsilver293",
+                        "authorChannelId": {
+                            "value": "UC2BQ3iqpM_p34NFr-Zb19-g"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 1,
+                        "publishedAt": "2026-05-06T19:24:01Z",
+                        "updatedAt": "2026-05-06T19:24:01Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "_nwINYUF11A9KkyXgQIoCZoPMvQ",
+            "id": "UgzBqDRHfdQFfNKOjHV4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "GkpJ3Gk1NtDQRqRZmq3rn8hlHuw",
+                    "id": "UgzBqDRHfdQFfNKOjHV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Puma Grip, consensus Best Outsole‼️",
+                        "textOriginal": "Puma Grip, consensus Best Outsole‼️",
+                        "authorDisplayName": "@andrewmcallister3903",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ndMNcS1RvVs5QHA6CSVpfj1EVnasQ8B9ZU01lmpDiFmEnz=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@andrewmcallister3903",
+                        "authorChannelId": {
+                            "value": "UC4gQWYrAQ9-UmDWRPbWgdBg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 20,
+                        "publishedAt": "2026-05-06T19:22:12Z",
+                        "updatedAt": "2026-05-06T19:22:12Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "n80DhpPseSAw0Y-8bAQEbl-f8i8",
+            "id": "Ugypu5qN1eDuJwnQvLx4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "0UJVwZzvpkeWCA98Dy93Fp_lKjU",
+                    "id": "Ugypu5qN1eDuJwnQvLx4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The MagMax OG is one of the Best Max Cushion gang shoes ever, on sale now. \nThe Velocity Nitro 4 is probably the Best $140 Versatile Daily Trainer ever, I prefer it to the Evo SL. The Azura is great. \nI have the Deviate 3, I use it for races as I'm not fast enough to warrant a Fast R3. It's one of my favorite shoes.",
+                        "textOriginal": "The MagMax OG is one of the Best Max Cushion gang shoes ever, on sale now. \nThe Velocity Nitro 4 is probably the Best $140 Versatile Daily Trainer ever, I prefer it to the Evo SL. The Azura is great. \nI have the Deviate 3, I use it for races as I'm not fast enough to warrant a Fast R3. It's one of my favorite shoes.",
+                        "authorDisplayName": "@andrewmcallister3903",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_ndMNcS1RvVs5QHA6CSVpfj1EVnasQ8B9ZU01lmpDiFmEnz=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@andrewmcallister3903",
+                        "authorChannelId": {
+                            "value": "UC4gQWYrAQ9-UmDWRPbWgdBg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 12,
+                        "publishedAt": "2026-05-06T19:20:55Z",
+                        "updatedAt": "2026-05-06T19:20:55Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "hwd5YUbzvuOoKu1Ncx3VGuDyblo",
+            "id": "Ugy6PAHYpCgTogz7RrF4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "Ba2IM096caYoXG581WBYhlXnuiI",
+                    "id": "Ugy6PAHYpCgTogz7RrF4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Fast R3 is amazing I'm mid/heel but this shoe makes me rely on fore more.",
+                        "textOriginal": "Fast R3 is amazing I'm mid/heel but this shoe makes me rely on fore more.",
+                        "authorDisplayName": "@petercini2022",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_m-pJfIBdTT3svPaSlhS8zTb1f_gZ5ia4T5uz1Jj2k=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@petercini2022",
+                        "authorChannelId": {
+                            "value": "UC9njE7j9MbLV2QSCRXtjt6A"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 2,
+                        "publishedAt": "2026-05-06T19:19:28Z",
+                        "updatedAt": "2026-05-06T19:19:28Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "fZxpbYdaW1RqcDmz1YWB4_OB9jA",
+            "id": "UgwA29lgyMFM0INHhBR4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "jRtK0lGG-jrhejExn_nCFbuQJmQ",
+                    "id": "UgwA29lgyMFM0INHhBR4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The only recent puma shoe I’ve had was the original velocity nitro. I put 400 miles on it and still use it for yardwork. The nitro cushion was amazing and puma grip is unmatched regarding durability. I’ve considered purchasing the newest velocity version but given your review and my current cushion needs, perhaps the magnify is a better way to go. Thank you for the great review of their lineup!",
+                        "textOriginal": "The only recent puma shoe I’ve had was the original velocity nitro. I put 400 miles on it and still use it for yardwork. The nitro cushion was amazing and puma grip is unmatched regarding durability. I’ve considered purchasing the newest velocity version but given your review and my current cushion needs, perhaps the magnify is a better way to go. Thank you for the great review of their lineup!",
+                        "authorDisplayName": "@brianflath9037",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l_NJxjrK2XoTfVt6wpbgCausCdYQ833RPDJ4HNTAfCeoo=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@brianflath9037",
+                        "authorChannelId": {
+                            "value": "UCem4Pe3SQwvAxiRINFK6bvQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 7,
+                        "publishedAt": "2026-05-06T19:00:35Z",
+                        "updatedAt": "2026-05-06T19:00:35Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "i_Zky365ogLQy2YgZbsV-tripOs",
+            "id": "Ugwd48pj4OpUFPcjynB4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "QyPu_c0ZM3hiI9T-gHAUEJxuV_8",
+                    "id": "Ugwd48pj4OpUFPcjynB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I thought the elite 4 was TPU not Peba",
+                        "textOriginal": "I thought the elite 4 was TPU not Peba",
+                        "authorDisplayName": "@camilomuzard3498",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_kyo9f1XOgLw2B7BguB_-VwWBF7BL3RFUSiUXMSIQc=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@camilomuzard3498",
+                        "authorChannelId": {
+                            "value": "UCdiOkjoCG9mAoVJCJo9tVYQ"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 20,
+                        "publishedAt": "2026-05-06T18:59:42Z",
+                        "updatedAt": "2026-05-06T18:59:42Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 3,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "f_eXNEIZFI1J6D5Rk9ibtc9JiIo",
+            "id": "UgwyfY6J3ECLtiaweVB4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "N4PK0qyQYZXVTO2p3HE6RENugZs",
+                    "id": "UgwyfY6J3ECLtiaweVB4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "So the Deviate Elite 4 isn't using Atpu like version 3?",
+                        "textOriginal": "So the Deviate Elite 4 isn't using Atpu like version 3?",
+                        "authorDisplayName": "@dannydavies2421",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_nKQ5YazVrAuS0SoNAH5j9WxXXvD88beIMG0RtThRQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@dannydavies2421",
+                        "authorChannelId": {
+                            "value": "UCkVR_BITaXcPizjw_GKmZDw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-05-06T18:54:15Z",
+                        "updatedAt": "2026-05-06T18:54:15Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 2,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "AomLanX_IP_mb-Rs_YFUq7tKHsk",
+            "id": "Ugw_rzl98Pi-XHKHk-F4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "VsSTZ7PcevBV97a8ds_j_rERwXc",
+                    "id": "Ugw_rzl98Pi-XHKHk-F4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "The most concise offering of all brands. Sure there’s some attributes missing, but it’s still capable of everything. No fat",
+                        "textOriginal": "The most concise offering of all brands. Sure there’s some attributes missing, but it’s still capable of everything. No fat",
+                        "authorDisplayName": "@Nextman916",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lD_3cpRjt3WmqoAtf_y2VaBDFpkcw5NEg0d5yGX2j28g=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@Nextman916",
+                        "authorChannelId": {
+                            "value": "UCM-0PYASOYPJr5spD_mDwoA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 10,
+                        "publishedAt": "2026-05-06T18:48:56Z",
+                        "updatedAt": "2026-05-06T18:49:08Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "62k8V0E8QMBz5Wa8MTLvZSgkIiI",
+            "id": "UgzOzqLkWFUCm9C1CYh4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "kYiqPH5n5lNMSwX1_J4hJ6_b1NU",
+                    "id": "UgzOzqLkWFUCm9C1CYh4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Puma really offers great value for money 👍",
+                        "textOriginal": "Puma really offers great value for money 👍",
+                        "authorDisplayName": "@bertone5526",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_k2Z6xibrg89ceTOo7QwIhmWgTtrF_4kXgPI5mFtPQPS_pSZElk3qsj1WdP_NCQ-9WqQw=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@bertone5526",
+                        "authorChannelId": {
+                            "value": "UCNnJWcx1LINez_QSIH3ZQHA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 18,
+                        "publishedAt": "2026-05-06T18:48:33Z",
+                        "updatedAt": "2026-05-06T18:48:33Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "h6JCFaLEvQeXLyqSMD-r3xfMDCA",
+            "id": "Ugyxd3XUWCKz27lnCvV4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "scJPilg-kbcp2_DHVHcis2G6rR4",
+                    "id": "Ugyxd3XUWCKz27lnCvV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Thankfully Puma is widening their running shoes because I couldn't before this past year fit in them. AsA heavier heel striker,  I currently have the Puma Magmax 2 for long,  easy runs and the Puma Deviate Elite 4 for 5K/10K racing. I liked the Deviate 4 for speed workouts,  but it was too narrow.",
+                        "textOriginal": "Thankfully Puma is widening their running shoes because I couldn't before this past year fit in them. AsA heavier heel striker,  I currently have the Puma Magmax 2 for long,  easy runs and the Puma Deviate Elite 4 for 5K/10K racing. I liked the Deviate 4 for speed workouts,  but it was too narrow.",
+                        "authorDisplayName": "@PhilipWatts-q5r",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mudJBOukNXf6EwU9s9qkSmrQeXVMInDb6nJZWhI4Ee75BBlCMMDWOLtD2fTJpyUniYrg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@PhilipWatts-q5r",
+                        "authorChannelId": {
+                            "value": "UCPJo2qDfOGbs_2epsbrD7Lw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-05-06T18:27:42Z",
+                        "updatedAt": "2026-05-06T18:27:42Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "VxJnmJtDM2w7H8kgHK05fzSGwQ4",
+            "id": "UgxWkZ9BR7i0FrTce9Z4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "OT17Yqlm7y1tJfMgfCd2Fj2wpn0",
+                    "id": "UgxWkZ9BR7i0FrTce9Z4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "I love Puma with all my heart. I have a pair of Magnify 3 for long/easy runs and a pair of deviate nitro 4 for quality sessions.",
+                        "textOriginal": "I love Puma with all my heart. I have a pair of Magnify 3 for long/easy runs and a pair of deviate nitro 4 for quality sessions.",
+                        "authorDisplayName": "@TheViaNuova",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_mrKLYYBOzQB5D9uwfDcoiExpKIXgiVjwbivsyLHJuzQg=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@TheViaNuova",
+                        "authorChannelId": {
+                            "value": "UCE84OiSORLrYSDKZR9gx4Uw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 4,
+                        "publishedAt": "2026-05-06T18:16:40Z",
+                        "updatedAt": "2026-05-06T18:16:40Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "kgA0Uwc8uhyAR8tyxnrQSnuVjgY",
+            "id": "Ugz_BHQ1PHrYdgypyal4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "nKmtV_iL2e1kdcSJq81_-w42kw0",
+                    "id": "Ugz_BHQ1PHrYdgypyal4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Hi, wanted to ask, do you use same sizing across all brands?  puma, adidas, nike, asics in particular.",
+                        "textOriginal": "Hi, wanted to ask, do you use same sizing across all brands?  puma, adidas, nike, asics in particular.",
+                        "authorDisplayName": "@WENEVERLEFT",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_lkolZz4QsUgdGc1tuFb3ec9QOWIN5ou53SnWH8oiU=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@WENEVERLEFT",
+                        "authorChannelId": {
+                            "value": "UCwMQaveM630khrpU29f072w"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 3,
+                        "publishedAt": "2026-05-06T18:04:19Z",
+                        "updatedAt": "2026-05-06T18:04:19Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "yGX_6WOksPW2uEUejAO128Dxucs",
+            "id": "UgyLhVrW0vc2sOrrI414AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "JmNyv5Kx9rBaYBCCw1fw_7WmcZY",
+                    "id": "UgyLhVrW0vc2sOrrI414AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "nice",
+                        "textOriginal": "nice",
+                        "authorDisplayName": "@pradyotkhandai-x4x",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/9xp505N32dDFUwMMA6tiS6qkTv19s6lWHgbyGwBeGAfMCqBRT8aYROdlI5Hxkfvy6eEYdQCm6e4=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@pradyotkhandai-x4x",
+                        "authorChannelId": {
+                            "value": "UCoodG3dXgkfounNG7B591UA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T17:39:21Z",
+                        "updatedAt": "2026-05-06T17:39:21Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "dXnX9QD_OqP6gFE4b7PhN-4Ihn0",
+            "id": "UgwsTH21rYElQs792XZ4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "X_qMmCERrUhrAa2FHvfikZkHxW4",
+                    "id": "UgwsTH21rYElQs792XZ4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Puma, buddies, my favorite underdog brand, I am pleading with you, put more volume in the midfoot of your shoes. I can't wear anything but the Magmax and racing shoes without my foot going to sleep.",
+                        "textOriginal": "Puma, buddies, my favorite underdog brand, I am pleading with you, put more volume in the midfoot of your shoes. I can't wear anything but the Magmax and racing shoes without my foot going to sleep.",
+                        "authorDisplayName": "@darkhorse0607",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/6bU39ld-lPUMgrWa80xsIzOzI7KtftMRj8nor2ZN8k8p3DTsBBTAkoaLfCdL607MT49My8NFnMI=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@darkhorse0607",
+                        "authorChannelId": {
+                            "value": "UC2r1R9aRT1qhGHGcp2gGvvg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 55,
+                        "publishedAt": "2026-05-06T17:39:11Z",
+                        "updatedAt": "2026-05-06T17:39:11Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 4,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "Xx3w8Zs3PnhuBA3uXTsFcteo3FQ",
+            "id": "UgzaaHR7hIkMGC1jbZx4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "6RkgVh3c4A594lP_gES4UDsPyuk",
+                    "id": "UgzaaHR7hIkMGC1jbZx4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Underrated lineup",
+                        "textOriginal": "Underrated lineup",
+                        "authorDisplayName": "@CuriousWallks",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/d2Lqyrgs6f0DJb6SFNM7e4nTrvCU45MmrrA8yiXOdedu7spyONqXXHVWv9iTKBgoIMrlHtqC=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@CuriousWallks",
+                        "authorChannelId": {
+                            "value": "UClD1kX6l50bf6DeP-J0ZoCA"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 27,
+                        "publishedAt": "2026-05-06T17:38:44Z",
+                        "updatedAt": "2026-05-06T17:38:44Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "ocoFkIAz_S_d7H46zfvnFoeQ1eE",
+            "id": "Ugxm5L-CNGCZzxWtysV4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "-2o-LrXMSB_xlS9_orG8nbnAQME",
+                    "id": "Ugxm5L-CNGCZzxWtysV4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "Thank you Mike.",
+                        "textOriginal": "Thank you Mike.",
+                        "authorDisplayName": "@cheekster777",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/ytc/AIdro_l1TZAttW5lsRyURnZDr08BF8de7XVJi7phEZr47AI=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@cheekster777",
+                        "authorChannelId": {
+                            "value": "UC5AmIb41y_aILv0SXwfihmw"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T17:31:56Z",
+                        "updatedAt": "2026-05-06T17:31:56Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 0,
+                "isPublic": true
+            }
+        },
+        {
+            "kind": "youtube#commentThread",
+            "etag": "wJsrX3ch5P2vmw51H4rkCSRFMbo",
+            "id": "UgyEk-zCCLqhFJHDE_x4AaABAg",
+            "snippet": {
+                "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                "videoId": "2-VwbKmQNw4",
+                "topLevelComment": {
+                    "kind": "youtube#comment",
+                    "etag": "YoB7wbqE4xo_bqk6KmHuqtVk1zY",
+                    "id": "UgyEk-zCCLqhFJHDE_x4AaABAg",
+                    "snippet": {
+                        "channelId": "UCe43pe3w4L6w3tNMRkWiJBA",
+                        "videoId": "2-VwbKmQNw4",
+                        "textDisplay": "first. love ur vids kofuzi ❤️‍🔥",
+                        "textOriginal": "first. love ur vids kofuzi ❤️‍🔥",
+                        "authorDisplayName": "@a.d.r.d8656",
+                        "authorProfileImageUrl": "https://yt3.ggpht.com/WIoV37FDs0PPCzp11BbenfWbcC_5Q2ptNv8D__eZEutSboNpWjZwiI5xGSyskxZSvEYf7-iEpQ=s48-c-k-c0x00ffffff-no-rj",
+                        "authorChannelUrl": "http://www.youtube.com/@a.d.r.d8656",
+                        "authorChannelId": {
+                            "value": "UC_6IsuC8RtR_TZA0QY9E_Kg"
+                        },
+                        "canRate": true,
+                        "viewerRating": "none",
+                        "likeCount": 0,
+                        "publishedAt": "2026-05-06T17:30:29Z",
+                        "updatedAt": "2026-05-06T17:30:29Z"
+                    }
+                },
+                "canReply": true,
+                "totalReplyCount": 1,
+                "isPublic": true
+            }
+        }
+    ]
+}
